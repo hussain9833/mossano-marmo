@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en" class="kmb-nuxt-site-html kmb-site-html">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wght@100;200;300;400;500;600;700;800;900&display=swap">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&display=swap">
+    <style type="text/css" id="site-root-css">
+        :root {
+            --bodyBg: #ffe0cc;
+            --bodyColor: #b8928d;
+            --bodyFontFamily: 'Spline Sans', sans-serif;
+            --bodyFontSize: 18px;
+            --bodyFontWeight: 300;
+            --bodyFontStyle: normal;
+            --bodyLineHeight: 1.2;
+            --bodyTextTransform: inherit;
+            --bodyTextLetterSpacing: inherit;
+            --primaryFont: 'Noto Serif Display', serif;
+            --secondaryFont: 'Spline Sans', sans-serif;
+            --pageContainer: 1150px;
+            --primaryColor: #ffe0cc;
+            --secondaryColor: #B8918D;
+            --accentColor: #b8928d;
+            --mutedColor: #FFFFFF;
+            --fifthColor: #000000;
+            --sixthColor: #E5E9F3;
+            --seventhColor: #000000;
+            --whiteColor: #FFFFFF;
+            --blackColor: #000000;
+            --transparentColor: transparent;
+            --primaryBorder: 1px solid #ffe0cc;
+            --secondaryBorder: 1px solid #B8918D;
+            --accentBorder: 1px solid #b8928d;
+            --borderRadius: 0;
+            --headerBg: #856a59ff;
+            --headerColor: #e2d8d0ff;
+            --headerHoverColor: #193660ff;
+            --headerActiveColor: #193660ff;
+            --headerFontFamily: 'Manrope', sans-serif;
+            --headerFontSize: 16px;
+            --headerFontWeight: 400;
+            --headerFontStyle: normal;
+            --headerLineHeight: 1.2;
+            --headerTextTransform: inherit;
+            --headerStickyBg: #ffe0cc;
+            --headerStickyColor: #000000;
+            --headerStickyOpacityPercentage: 0;
+            --headerStickyBlur: 0;
+            --backToTopColor: #ffe0cc;
+            --backToTopBg: #b8928d;
+            --backToTopBorderColor: #b8928d;
+            --footerBg: #856a59ff;
+            --footerColor: #b8928d;
+            --footerFontFamily: 'Manrope', sans-serif;
+            --footerFontSize: 16px;
+            --footerFontWeight: 400;
+            --footerFontStyle: normal;
+            --footerLineHeight: 1.2;
+            --footerTextTransform: inherit;
+            --headlineH1Color: #b8928d;
+            --headlineH1FontFamily: 'Noto Serif Display', serif;
+            --headlineH1FontSize: 50px;
+            --headlineH1FontWeight: 600;
+            --headlineH1FontStyle: normal;
+            --headlineH1LineHeight: 1.3;
+            --headlineH1TextTransform: none;
+            --headlineH1TextDecoration: none;
+            --headlineH1LineVisible: block;
+            --headlineH1LineBg: #000000;
+            --headlineH2Color: #b8928d;
+            --headlineH2FontFamily: 'Noto Serif Display', serif;
+            --headlineH2FontSize: 40px;
+            --headlineH2FontWeight: 600;
+            --headlineH2FontStyle: normal;
+            --headlineH2LineHeight: 1.3;
+            --headlineH2TextTransform: inherit;
+            --headlineH2TextDecoration: inherit;
+            --subTitleH3Color: #B8918D;
+            --subTitleH3FontFamily: 'Spline Sans', sans-serif;
+            --subTitleH3FontSize: 24px;
+            --subTitleH3FontWeight: 400;
+            --subTitleH3FontStyle: normal;
+            --subTitleH3LineHeight: 1.2;
+            --subTitleH3TextTransform: inherit;
+            --subTitleH3TextDecoration: inherit;
+            --subTitleH4Color: #b8928d;
+            --subTitleH4FontFamily: 'Spline Sans', sans-serif;
+            --subTitleH4FontSize: 20px;
+            --subTitleH4FontWeight: 600;
+            --subTitleH4FontStyle: normal;
+            --subTitleH4LineHeight: 1.2;
+            --subTitleH4TextTransform: inherit;
+            --subTitleH4TextDecoration: inherit;
+            --bodyText1Color: #000000;
+            --bodyText1FontFamily: 'Spline Sans', sans-serif;
+            --bodyText1FontSize: 18px;
+            --bodyText1FontWeight: 400;
+            --bodyText1FontStyle: normal;
+            --bodyText1LineHeight: 1.4;
+            --bodyText1TextTransform: inherit;
+            --bodyText1TextDecoration: inherit;
+            --bodyText2Color: #000000;
+            --bodyText2FontFamily: 'Spline Sans', sans-serif;
+            --bodyText2FontSize: 18px;
+            --bodyText2FontWeight: 300;
+            --bodyText2FontStyle: normal;
+            --bodyText2LineHeight: 1.6;
+            --bodyText2TextTransform: inherit;
+            --bodyText2TextDecoration: inherit;
+            --bodyText3Color: #b8928d;
+            --bodyText3FontFamily: 'Spline Sans', sans-serif;
+            --bodyText3FontSize: 16px;
+            --bodyText3FontWeight: 400;
+            --bodyText3FontStyle: normal;
+            --bodyText3LineHeight: 1.6;
+            --bodyText3TextTransform: inherit;
+            --bodyText3TextDecoration: inherit;
+            --overline1Color: #000000;
+            --overline1FontFamily: 'Spline Sans', sans-serif;
+            --overline1FontSize: 16px;
+            --overline1FontWeight: 600;
+            --overline1FontStyle: normal;
+            --overline1LineHeight: 1.3;
+            --overline1TextTransform: inherit;
+            --overline1TextDecoration: inherit;
+            --overline2Color: #000000;
+            --overline2FontFamily: 'Spline Sans', sans-serif;
+            --overline2FontSize: 14px;
+            --overline2FontWeight: 400;
+            --overline2FontStyle: normal;
+            --overline2LineHeight: 1.3;
+            --overline2TextTransform: inherit;
+            --overline2TextDecoration: inherit;
+            --caption1Color: #B8918D;
+            --caption1FontFamily: 'Spline Sans', sans-serif;
+            --caption1FontSize: 18px;
+            --caption1FontWeight: 600;
+            --caption1FontStyle: normal;
+            --caption1LineHeight: 1.2;
+            --caption1TextTransform: inherit;
+            --caption1TextDecoration: inherit;
+            --caption2Color: #000000;
+            --caption2FontFamily: 'Spline Sans', sans-serif;
+            --caption2FontSize: 18px;
+            --caption2FontWeight: 400;
+            --caption2FontStyle: normal;
+            --caption2LineHeight: 1.2;
+            --caption2TextTransform: inherit;
+            --caption2TextDecoration: line-through;
+            --caption3Color: #000000;
+            --caption3FontFamily: 'Spline Sans', sans-serif;
+            --caption3FontSize: 12px;
+            --caption3FontWeight: 400;
+            --caption3FontStyle: normal;
+            --caption3LineHeight: 1.2;
+            --caption3TextTransform: inherit;
+            --caption3TextDecoration: inherit;
+            --fieldLabelColor: #B8918D;
+            --fieldLabelFontFamily: 'Spline Sans', sans-serif;
+            --fieldLabelFontSize: 16px;
+            --fieldLabelFontWeight: 600;
+            --fieldLabelFontStyle: normal;
+            --fieldLabelLineHeight: 1.2;
+            --fieldLabelTextTransform: inherit;
+            --fieldLabelTextDecoration: inherit;
+            --inputFieldColor: #b8928d;
+            --inputFieldBg: #ffe0cc;
+            --inputFieldBorderColor: #000000;
+            --inputFieldFocusBorderColor: #E5E9F3;
+            --inputFieldFontFamily: 'Spline Sans', sans-serif;
+            --inputFieldFontSize: 16px;
+            --inputFieldFontWeight: 400;
+            --inputFieldFontStyle: normal;
+            --inputFieldLineHeight: 1.2;
+            --inputFieldTextTransform: inherit;
+            --inputFieldTextDecoration: inherit;
+            --btnFontFamily: 'Spline Sans', sans-serif;
+            --btnFontSize: 16px;
+            --btnFontWeight: 600;
+            --btnFontStyle: normal;
+            --btnTextTransform: uppercase;
+            --btnTextDecoration: inherit;
+            --btnBg: #b8928d;
+            --btnHoverBg: transparent;
+            --btnColor: #ffe0cc;
+            --btnHoverColor: #b8928d;
+            --btnBorderColor: #b8928d;
+            --btnHoverBorderColor: #b8928d;
+            --btnBorderRadius: 30px;
+            --btnBorderWidth: 1px;
+            --btnBorderStyle: solid;
+            --btnPrimaryBg: #b8928d;
+            --btnPrimaryHoverBg: transparent;
+            --btnPrimaryColor: #ffe0cc;
+            --btnPrimaryHoverColor: #b8928d;
+            --btnPrimaryBorderColor: #b8928d;
+            --btnPrimaryHoverBorderColor: #b8928d;
+            --btnPrimaryDisabledBg: #ffe0cc;
+            --btnPrimaryDisabledColor: #B8918D;
+            --btnSecondaryBg: transparent;
+            --btnSecondaryHoverBg: #b8928d;
+            --btnSecondaryColor: #b8928d;
+            --btnSecondaryHoverColor: #ffe0cc;
+            --btnSecondaryBorderColor: #b8928d;
+            --btnSecondaryHoverBorderColor: #b8928d;
+            --btnLinkColor: #b8928d;
+            --btnLinkHoverColor: #000000;
+            --btnLinkTextDecoration: underline;
+            --btnLinkLabelIcon: "e91f";
+            --imageBorderRadius: 0px;
+            --gridItemBorderRadius: 0px;
+            --accordionBg: #ffe0cc;
+            --accordionColor: #000000;
+            --accordionBorderColor: #B8918D;
+            --accordionHeadBg: #ffe0cc;
+            --accordionHeadColor: #B8918D;
+            --miniBannerBg: #E5E9F3;
+            --miniBannerBorderColor: #b8928d;
+            --cardsBg: #ffe0cc;
+            --cardsBorderColor: #b8928d;
+            --tabBg: #B8918D;
+            --tabColor: #FFFFFF;
+            --tabHoverBg: #B8918D;
+            --tabHoverColor: #b8928d;
+            --tabActiveBg: #b8928d;
+            --tabActiveColor: #FFFFFF;
+            --tabFontFamily: 'Spline Sans', sans-serif;
+            --tabFontSize: 16px;
+            --tabFontWeight: 400;
+            --tabActiveFontWeight: 400;
+            --tabFontStyle: normal;
+            --tabTextTransform: inherit;
+            --tabTextDecoration: inherit;
+            --overlayBg: rgba(255, 224, 204, 0.7);
+            --overlayColor: #000000;
+            --imageBackdropFilter: 0px;
+            --sliderNavColor: #FFFFFF;
+            --sliderNavBg: #b8928d;
+            --sliderIndicatorsBg: #b8928d;
+            --sliderIndicatorsColor: #B8918D;
+            --widgetTintBackgroundColor: #ffbb8f;
+            --storeBodyBg: #FFFFFF;
+            --storeBodyColor: #000000;
+            --storeBtnPrimaryBg: #b8928d;
+            --storeBtnPrimaryHoverBg: transparent;
+            --storeBtnPrimaryColor: #FFFFFF;
+            --storeBtnPrimaryHoverColor: #b8928d;
+            --storeBtnPrimaryBorderColor: #b8928d;
+            --storeBtnPrimaryHoverBorderColor: #b8928d;
+            --storeBtnPrimaryDisabledBg: #ffe0cc;
+            --storeBtnPrimaryDisabledColor: #B8918D;
+            --storeBtnSecondaryBg: transparent;
+            --storeBtnSecondaryHoverBg: #b8928d;
+            --storeBtnSecondaryColor: #000000;
+            --storeBtnSecondaryHoverColor: #FFFFFF;
+            --storeBtnSecondaryBorderColor: #000000;
+            --storeBtnSecondaryHoverBorderColor: #b8928d;
+            --storeBtnSecondaryDisabledBg: #ffe0cc;
+            --storeBtnSecondaryDisabledColor: #B8918D;
+            --blogBodyBg: #FFFFFF;
+            --blogBodyColor: #000000;
+            --blogBtnPrimaryBg: #b8928d;
+            --blogBtnPrimaryHoverBg: transparent;
+            --blogBtnPrimaryColor: #ffe0cc;
+            --blogBtnPrimaryHoverColor: #b8928d;
+            --blogBtnPrimaryBorderColor: #b8928d;
+            --blogBtnPrimaryHoverBorderColor: #b8928d;
+            --blogBtnPrimaryDisabledBg: #ffe0cc;
+            --blogBtnPrimaryDisabledColor: #B8918D;
+            --blogBtnSecondaryBg: transparent;
+            --blogBtnSecondaryHoverBg: #b8928d;
+            --blogBtnSecondaryColor: #b8928d;
+            --blogBtnSecondaryHoverColor: #ffe0cc;
+            --blogBtnSecondaryBorderColor: #b8928d;
+            --blogBtnSecondaryHoverBorderColor: #b8928d;
+            --blogBtnSecondaryDisabledBg: #ffe0cc;
+            --blogBtnSecondaryDisabledColor: #B8918D;
+            --headerBorderRadius: 0px;
+            --headerPaddingTop: 14px;
+            --headerPaddingBottom: 14px;
+            --headerShadowX: 0px;
+            --headerShadowY: 0px;
+            --headerShadowBlur: 0px;
+            --headerShadowColor: transparent;
+            --headerBorderTop: 0px;
+            --headerBorderBottom: 0px;
+            --headerBorderLeft: 0px;
+            --headerBorderRight: 0px;
+            --headerBorderColor: transparent;
+            --tableRowBg: #ffe0cc;
+            --tableOddRowBg: #856a59ff;
+        }
+    </style>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preload" as="style"
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wght@100;200;300;400;500;600;700;800;900&display=swap">
+    <link rel="preload" as="style"
+        href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&display=swap">
+    <link rel="prefetch" as="image" type="image/svg+xml" href="/_nuxt/kmb-site-icons.CvUmEJwD.svg">
+    <meta name="description" content="Site description">
+    <link rel="canonical" href="https://mossanomarmo.com">
+    <link rel="icon" type="image/svg+xml" href="assets/images/Screenshot_2025-07-23_at_2.00.58_PM_418f6.png">
+    <script type="application/ld+json"
+        data-hid="home-jsonld">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Massano Marmo","url":"https://mossanomarmo.com","logo":"https://mossanomarmo.com/img/x-0/y-0/w-786/h-312/u/100747/465829/Screenshot_2025-07-02_at_11.06.38_AM_24971.png","address":{"@type":"PostalAddress","streetAddress":"Mumbai, Maharashtra, India"},"contactPoint":[{"@type":"ContactPoint","telephone":"+91 961-917-6132"},{"@type":"ContactPoint","telephone":"7900192533"}]}</script>
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Home">
+    <meta property="og:locale" content="en_Us">
+    <meta property="og:url" content="https://mossanomarmo.com">
+    <meta property="og:image"
+        content="/img/x-7/y-2/w-926/h-926/ww-128/wh-128/q-100/f-webp/fitp-centre/u/100747/465829/Screenshot_2025-07-23_at_2.00.58_PM_418f6.png">
+    <meta property="og:image:width" content="165">
+    <meta property="og:image:height" content="90">
+    <meta name="twitter:card" content="website">
+    <meta name="twitter:title" content="Home">
+    <meta name="twitter:url" content="https://mossanomarmo.com">
+    <meta name="twitter:image"
+        content="/img/x-7/y-2/w-926/h-926/ww-128/wh-128/q-100/f-webp/fitp-centre/u/100747/465829/Screenshot_2025-07-23_at_2.00.58_PM_418f6.png">
+    <meta name="theme-color" content="#ffe0cc">
+</head>
+
+<body
+    class="kmb-site-body kmb-template-default kmb-site-default-language-en-us kmb-site-image-filter-id-1 kmb-site-image-filter-name-normal kmb-site-page-animation"
+    id="kmb-site-layout">
+    <div id="__nuxt"><!--[-->
+        <header id="kmb-header" style="--header-overlap-top:0px;--kmb-menu-extras-width:206px;"
+            class="kmb-site-header kmb-horizontal-header-menu kmb-header-align-left kmb-horizontal-left-header-menu kmb-horizontal-header-align-left-menu kmb-site-header-structure-type-v1 kmb-site-header-container-wide kmb-site-header-has-menu-extras kmb-site-header-menu-extras-has-button kmb-site-header-menu-extras-has-contacts kmb-site-header-hidden-menu-extras">
+            <div id="kmb-site-header-container" class="kmb-site-header-container kmb-widget-container">
+                <div class="kmb-header-row kmb-header-text">
+                    <div class="kmb-site-logo kmb-site-header-logo"><a aria-current="page" href="index.html"
+                            class="router-link-active router-link-exact-active kmb-logo-link kmb-logo-type-1 kmb-logo-shape-type-rectangular kmb-logo-size-type-large kmb-header-logo-link"><img
+                                src="assets/images/Screenshot_2025-07-02_at_11.06.38_AM_24971.png"
+                                class="kmb-site-logo-img kmb-widget-image-item-no-rounded" alt="Massano Marmo"></a>
+                    </div>
+                    <div
+                        class="kmb-header-menu kmb-horizontal-menu kmb-header-text kmb-site-default-dir flex flex-1 kmb-header-align-left-menu justify-start kmb-dropdown-menu">
+                        <button class="kmb-navbar-toggles" type="button" aria-label="toggle"><span
+                                class="kmb-nav-icons"></span></button><!---->
+                        <div class="kmb-horizontal-menu-navbar-collapse">
+                            <nav class="kmb-horizontal-navbar-collapse-menu flex">
+                                <ul class="kmb-main-menu"><!--[-->
+                                    <li class="kmb-menu-item kmb-menu-item-level-0 kmb-menu-item-type-page kmb-menu-page-id-2621287"
+                                        data-menu-item-key="5926542529004816"><a aria-current="page" href="index.html"
+                                            class="router-link-active router-link-exact-active kmb-menu-item-link kmb-menu-item-link-active">Home</a><!---->
+                                    </li>
+                                    <li class="kmb-menu-item kmb-menu-item-level-0 kmb-menu-item-type-page kmb-menu-page-id-2621288"
+                                        data-menu-item-key="6309310423674899"><a href="about-us.html"
+                                            class="kmb-menu-item-link">About Us</a><!----></li><!---->
+                                    <li class="kmb-menu-item kmb-menu-item-level-0 kmb-menu-item-type-external-url"
+                                        data-menu-item-key="1245241851598489"><a class="kmb-menu-item-link"
+                                            href="https://online.flippingbook.com/view/696103094/4/"
+                                            target="_blank">Projects</a><!----></li><!---->
+                                    <li class="kmb-menu-item kmb-menu-item-level-0 kmb-menu-item-type-page kmb-menu-page-id-2621289"
+                                        data-menu-item-key="2381361393231426"><a href="clients.html"
+                                            class="kmb-menu-item-link">Clients</a><!----></li><!--]--><!---->
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                    <div class="kmb-header-menu-extras kmb-header-main-menu-extras">
+                        <ul class="kmb-site-header-menu-extras kmb-menu-extras"><!----><!----><!---->
+                            <li class="kmb-extras-item kmb-extras-item-has-sub-menu kmb-extras-contact-item"><span
+                                    class="kmb-extras-item-icon kmb-extras-contact-item-icon"><i
+                                        class="kmb-site-icon-contacts"></i><i
+                                        class="kmb-site-icon-angle-down inline-block ml-2"></i></span>
+                                <ul class="kmb-extras-item-menu kmb-extras-contacts-list kmb-site-default-dir"><!--[-->
+                                    <li
+                                        class="kmb-extras-contacts-list-item kmb-extras-contacts-list-phones-item flex mb-6">
+                                        <span class="kmb-extras-inner-contact-item-icon"><i
+                                                class="kmb-site-icon-phone-o"></i></span>
+                                        <ul class="kmb-extras-inner-conatcts-list kmb-extras-phones-list mx-2"><!--[-->
+                                            <li class="kmb-extras-inner-contact-item kmb-phone-item mb-4"><a
+                                                    href="tel:+91 961-917-6132"
+                                                    class="kmb-extras-item-value inline-block">+91 961-917-6132</a><span
+                                                    class="kmb-extras-item-label kmb-phone-item-label kmb-widget-text-body3 kmb-text-color-inherit mt-2 block">Mossano
+                                                    Marmo</span></li><!--]-->
+                                        </ul>
+                                    </li>
+                                    <li
+                                        class="kmb-extras-contacts-list-item kmb-extras-contacts-list-emails-item flex mb-6">
+                                        <span class="kmb-extras-inner-contact-item-icon"><i
+                                                class="kmb-site-icon-email-o"></i></span>
+                                        <ul class="kmb-extras-inner-conatcts-list kmb-extras-emails-list mx-2"><!--[-->
+                                            <li class="kmb-extras-inner-contact-item kmb-phone-item mb-4"><a
+                                                    href="/cdn-cgi/l/email-protection#533a3d353c133e3c2020323d3c34213c26237d303c3e"
+                                                    class="kmb-extras-item-value inline-block"><span
+                                                        class="__cf_email__"
+                                                        data-cfemail="8ce5e2eae3cce1e3ffffede2e3ebfee3f9fca2efe3e1">[email&#160;protected]</span></a><!---->
+                                            </li><!--]-->
+                                        </ul>
+                                    </li><!----><!--]-->
+                                </ul>
+                            </li>
+                            <li class="kmb-extras-item kmb-extras-button-item"><a href="#"
+                                    class="kmb-widget-btn kmb-widget-primary-btn kmb-header-extras-btn kmb-header-extras-contacts-btn"
+                                    style="--custom-btn-background:#193660ff;"><!--[--><!----><!----><span
+                                        class="kmb-widget-btn-label">Contact us</span><!----><!--]--></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main id="main-content" class="kmb-site-page"><!--[--><!--[-->
+            <div></div><!--[--><!--nuxt-delay-hydration-component--><!--[-->
+            <div class="kmb-site-page-content kmb-site-page-id-2621287 kmb-site-page-type-id-1 kmb-site-page-type-home"
+                data-page-template-type="1" data-testid="page-template-type-1"><!--[-->
+                <div class="kmb-page-widget kmb-site-widget-has-color kmb-site-widget-has-background-color kmb-site-widget-has-secondary-bg banner banner-type-t1 banner-t1-v1"
+                    style="padding-top:0px;padding-bottom:0px;--widget-bg:#ffe0cc00;--widget-title-color:#ebe4dfff;--widget-description-color:#ebe4dfff;--widget-sub-title-color:#ebe4dfff;--widget-divider-color:#ebe4dfff;--widget-secondary-bg:#ffe0cc;background:linear-gradient(#ffe0cc00), #FFFFFF;"
+                    id="BannerSettingsT1V1_13336965531621"><!----><!--[-->
+                    <div class="kmb-widget-container-fluid">
+                        <div class="kmb-widget-content text-center">
+                            <div class="kmb-widget-bg-image-item kmb-parallax-wrapper relative kmb-widget-banner-item kmb-widget-hidden-bg-image kmb-widget-bg-image-with-overlay kmb-widget-bg-image-with-blur bg-center w-full kmb-widget-bg-image-group-with-bg-overlay"
+                                style="min-height:720px;">
+                                <div class="kmb-widget-bg-image" data-height="720"><img data-nuxt-img=""
+                                        srcset="assets/images/Untitled_design_-_2025-09-12T132555.917_ee233.png 1x"
+                                        onerror="this.setAttribute('data-error', 1)" alt="Massano Marmo" loading="lazy"
+                                        style="transform:translate3d(0, 0%, 0) scale(1.2 );will-change:transform;"
+                                        class="kmb-bg-widget-image-item kmb-widget-bg-parallax-image" data-width="1900"
+                                        data-height="720"
+                                        src="assets/images/Untitled_design_-_2025-09-12T132555.917_ee233.png"></div>
+                                <div class="kmb-widget-bg-image-content"><!--[-->
+                                    <div class="kmb-widget-overlay kmb-widget-bg-image-overlay-content">
+                                        <div class="kmb-widget-overlay-content flex items-center"><!--[--><!--[-->
+                                            <div class="kmb-widget-container kmb-banner-widget-item-container">
+                                                <div
+                                                    class="kmb-widget-banner-content kmb-widget-banner-content-bg py-6 md_py-10 md_px-6 w-full relative z-10">
+                                                    <div class="kmb-widget-aligment-wrap"><!--[--><!--[-->
+                                                        <h1 class="kmb-widget-rich-text kmb-widget-title kmb-widget-title-h1 kmb-widget-title-no-divider kmb-banner-title"
+                                                            data-max-chars="150"><span
+                                                                class="kmb-live-tag-label kmb-rich-text-paragraph"
+                                                                dir=""><span class="kmb-color-tag-label kmb-rich-text"
+                                                                    style="color: #79611D; font-family: var(--primaryFont)"
+                                                                    data-text-family="var(--primaryFont)">Exquisite
+                                                                    Marble Collection</span></span></h1>
+                                                        <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 kmb-banner-description"
+                                                            data-max-chars="1200">
+                                                            <p class="kmb-live-tag-label kmb-rich-text-paragraph"
+                                                                dir=""><span class="kmb-color-tag-label kmb-rich-text"
+                                                                    style="color: #193660; font-family: var(--secondaryFont)"
+                                                                    data-text-family="var(--secondaryFont)"><strong>From
+                                                                        classic hues to captivating patterns, our marble
+                                                                        tiles are the perfect choice for elevating
+                                                                        interiors, creating a sophisticated ambiance,
+                                                                        and showcasing superior
+                                                                        craftsmanship.</strong></span></p>
+                                                        </div>
+                                                        <div class="kmb-widget-btn-group kmb-widget-btn-group-center">
+                                                            <!--[--><!--[--><a
+                                                                href="store-collections-natural-stone.html?id=258414"
+                                                                class="kmb-widget-btn kmb-widget-primary-btn"
+                                                                style="--custom-hover-btn-color:#ebe4dfff;--custom-hover-btn-border-color:#856c5bff;--custom-hover-btn-background:#856c5bff;--custom-btn-background:#856c5bff;"><!--[--><!----><!----><span
+                                                                    class="kmb-widget-btn-label">Learn
+                                                                    More</span><!----><!--]--></a><!----><!--]--><!--]-->
+                                                        </div><!--]--><!--]-->
+                                                    </div>
+                                                </div>
+                                            </div><!--]--><!--]-->
+                                        </div>
+                                    </div><!--]-->
+                                </div>
+                            </div>
+                        </div>
+                    </div><!--]-->
+                </div>
+                <div class="kmb-page-widget kmb-site-widget-has-color kmb-site-widget-has-background-color kmb-site-widget-has-secondary-bg services services-t9 services-t9-v1 kmb-widget-bg"
+                    style="padding-top:38px;padding-bottom:38px;--widget-bg:#856c5bff;--widget-title-color:#ebe4dfff;--widget-description-color:#ebe4dfff;--widget-sub-title-color:#ebe4dfff;--widget-divider-color:#ebe4dfff;--widget-secondary-bg:#ffe0cc;background:linear-gradient(#856c5bff), #FFFFFF;"
+                    id="ServicesSettingsT9V1_7296163453881"><!----><!--[-->
+                    <div class="relative kmb-widget-container-fluid kmb-widget-container-fluid-frame"><!--[-->
+                        <div class="kmb-widget-content services-content">
+                            <div class="kmb-widget-row justify-center"><!--[-->
+                                <div class="lg_w-1-4 md_w-1-2 w-full kmb-widget-col my-6"><!--[-->
+                                    <div class="flex -mx-4 md_flex-row flex-col items-center justify-center">
+                                        <div class="w-24 kmb-widget-col kmb-md-widget-col-group">
+                                            <div data-width="50"
+                                                class="kmb-widget-image kmb-widget-image-icon kmb-widget-image-no-filter kmb-widget-service-image kmb-widget-full-image kmb-md-image-center">
+                                                <img width="50" height="50" data-nuxt-img=""
+                                                    onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                    alt="Massano Marmo" data-width="50" data-height="50"
+                                                    class="kmb-widget-image-item kmb-widget-icon kmb-widget-type-icon"
+                                                    style="width:50px;max-width:50px;max-height:50px;"
+                                                    src="assets/images/pack2icon8.png"></div>
+                                        </div>
+                                        <div class="w-5-6 kmb-widget-col">
+                                            <h4 class="kmb-widget-rich-text kmb-widget-title-h4 kmb-widget-item-title kmb-service-name md_text-left text-center"
+                                                data-max-chars="150">Custom Marble Design Consultation</h4>
+                                        </div>
+                                    </div><!--]-->
+                                </div>
+                                <div class="lg_w-1-4 md_w-1-2 w-full kmb-widget-col my-6"><!--[-->
+                                    <div class="flex -mx-4 md_flex-row flex-col items-center justify-center">
+                                        <div class="w-24 kmb-widget-col kmb-md-widget-col-group">
+                                            <div data-width="50"
+                                                class="kmb-widget-image kmb-widget-image-icon kmb-widget-image-no-filter kmb-widget-service-image kmb-widget-full-image kmb-md-image-center">
+                                                <img width="50" height="50" data-nuxt-img=""
+                                                    onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                    alt="Massano Marmo" data-width="50" data-height="50"
+                                                    class="kmb-widget-image-item kmb-widget-icon kmb-widget-type-icon"
+                                                    style="width:50px;max-width:50px;max-height:50px;"
+                                                    src="assets/images/pack2icon7.png"></div>
+                                        </div>
+                                        <div class="w-5-6 kmb-widget-col">
+                                            <h4 class="kmb-widget-rich-text kmb-widget-title-h4 kmb-widget-item-title kmb-service-name md_text-left text-center"
+                                                data-max-chars="150">Marble Installation Services</h4>
+                                        </div>
+                                    </div><!--]-->
+                                </div>
+                                <div class="lg_w-1-4 md_w-1-2 w-full kmb-widget-col my-6"><!--[-->
+                                    <div class="flex -mx-4 md_flex-row flex-col items-center justify-center">
+                                        <div class="w-24 kmb-widget-col kmb-md-widget-col-group">
+                                            <div data-width="50"
+                                                class="kmb-widget-image kmb-widget-image-icon kmb-widget-image-no-filter kmb-widget-service-image kmb-widget-full-image kmb-md-image-center">
+                                                <img width="50" height="50" data-nuxt-img=""
+                                                    onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                    alt="Massano Marmo" data-width="50" data-height="50"
+                                                    class="kmb-widget-image-item kmb-widget-icon kmb-widget-type-icon"
+                                                    style="width:50px;max-width:50px;max-height:50px;"
+                                                    src="assets/images/pack2icon6.png"></div>
+                                        </div>
+                                        <div class="w-5-6 kmb-widget-col">
+                                            <h4 class="kmb-widget-rich-text kmb-widget-title-h4 kmb-widget-item-title kmb-service-name md_text-left text-center"
+                                                data-max-chars="150">Marble Maintenance and Restoration</h4>
+                                        </div>
+                                    </div><!--]-->
+                                </div>
+                                <div class="lg_w-1-4 md_w-1-2 w-full kmb-widget-col my-6"><!--[-->
+                                    <div class="flex -mx-4 md_flex-row flex-col items-center justify-center">
+                                        <div class="w-24 kmb-widget-col kmb-md-widget-col-group">
+                                            <div data-width="50"
+                                                class="kmb-widget-image kmb-widget-image-icon kmb-widget-image-no-filter kmb-widget-service-image kmb-widget-full-image kmb-md-image-center">
+                                                <img width="50" height="50" data-nuxt-img=""
+                                                    onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                    alt="Massano Marmo" data-width="50" data-height="50"
+                                                    class="kmb-widget-image-item kmb-widget-icon kmb-widget-type-icon"
+                                                    style="width:50px;max-width:50px;max-height:50px;"
+                                                    src="assets/images/pack2icon5.png"></div>
+                                        </div>
+                                        <div class="w-5-6 kmb-widget-col">
+                                            <h4 class="kmb-widget-rich-text kmb-widget-title-h4 kmb-widget-item-title kmb-service-name md_text-left text-center"
+                                                data-max-chars="150">Marble Furniture and Décor</h4>
+                                        </div>
+                                    </div><!--]-->
+                                </div><!--]-->
+                            </div>
+                        </div><!--]-->
+                    </div><!--]-->
+                </div>
+                <div class="kmb-page-widget kmb-page-widget-background-1 kmb-site-widget-has-color kmb-site-widget-has-background-color kmb-site-widget-has-secondary-bg gallery gallery-t9 gallery-t9-v1"
+                    style="padding-top:38px;padding-bottom:38px;--widget-bg:#856a59ff;--widget-title-color:#b8928d;--widget-sub-title-color:#B8918D;--widget-description-color:#000000;--widget-secondary-bg:rgba(255,224,204, 1);background:linear-gradient(#856a59ff), #FFFFFF;"
+                    id="GallerySettingsT9V1_13178424163481"><!----><!--[-->
+                    <div class="relative kmb-widget-container-fluid kmb-widget-container-fluid-frame"><!--[-->
+                        <div class="kmb-widget-content kmb-gallery-content">
+                            <div class="kmb-widget-titles-info text-left lg_w-1-2 w-full">
+                                <h2 class="kmb-widget-rich-text kmb-widget-title kmb-widget-title-h1"
+                                    data-max-chars="150"><span class="kmb-live-tag-label kmb-rich-text-paragraph"
+                                        dir=""><span class="kmb-color-tag-label"
+                                            style="color: #ffe0cc">Projects</span></span></h2>
+                            </div>
+                            <div class="kmb-widget-row justify-center">
+                                <div class="lg_w-1-4 w-full kmb-widget-col kmb-lg-widget-col-group">
+                                    <div class="flex flex-col h-full kmb-first-col">
+                                        <div
+                                            class="kmb-gallery-info-block kmb-widget-bg flex flex-col justify-center h-full px-8 py-5 kmb-widget-col-group">
+                                            <!--[-->
+                                            <h3 class="kmb-widget-rich-text kmb-widget-sub-title text-left"
+                                                data-max-chars="150"><span
+                                                    class="kmb-live-tag-label kmb-rich-text-paragraph" dir="">Building
+                                                    Landmark Spaces With Mossano Marmo</span></h3>
+                                            <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-left mb-0"
+                                                data-max-chars="150">
+                                                <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir="">Proud to
+                                                    have partnered with top builders and developers, supplying premium
+                                                    marble across multiple large-scale residential and commercial
+                                                    towers.</p>
+                                            </div><!--]-->
+                                        </div>
+                                        <div data-width="415"
+                                            class="kmb-widget-image kmb-single-gallery-item kmb-widget-full-image kmb-widget-el-group">
+                                            <img width="415" height="736" data-nuxt-img=""
+                                                onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                alt="Massano Marmo" data-width="415" data-height="736"
+                                                class="kmb-widget-image-item kmb-widget-type-image"
+                                                style="max-width:415px;max-height:736px;"
+                                                src="assets/images/4444_ae638.png"></div>
+                                        <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                            data-max-chars="1200">
+                                            <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                    class="kmb-color-tag-label" style="color: #ffe0cc">VADI Lake
+                                                    Mulshi</span></p>
+                                            <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                    class="kmb-color-tag-label" style="color: #ffe0cc">60,000
+                                                    Sqft</span></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="lg_w-3-4 w-full kmb-widget-col">
+                                    <div class="kmb-widget-row kmb-gallery-row h-full">
+                                        <div
+                                            class="kmb-widget-col lg_w-1-3 w-full self-stretch kmb-self-stretch-img-col flex flex-col justify-between">
+                                            <!--[-->
+                                            <div class="w-full h-auto kmb-content-col"><!--[-->
+                                                <div data-width="407"
+                                                    class="kmb-widget-image kmb-widget-full-image kmb-widget-el-group">
+                                                    <img width="407" height="736" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="407" data-height="736"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:407px;max-height:736px;"
+                                                        src="assets/images/Screenshot_2025-12-02_at_5.48.40_PM_394df.png">
+                                                </div>
+                                                <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                                    data-max-chars="1200">
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">Salsette
+                                                            27 </span></p>
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">4,50,000
+                                                            Sqft</span></p>
+                                                </div><!--]-->
+                                            </div>
+                                            <div class="w-full h-auto kmb-content-col"><!--[-->
+                                                <div data-width="407"
+                                                    class="kmb-widget-image kmb-widget-full-image kmb-widget-el-group">
+                                                    <img width="407" height="398" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="407" data-height="398"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:407px;max-height:398px;"
+                                                        src="assets/images/Navi-Mumbai-International-Airport_85b38.jpg">
+                                                </div>
+                                                <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                                    data-max-chars="1200">
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label"
+                                                            style="color: rgb(255, 224, 204)">Navi Mumbai International
+                                                            Ariport</span></p>
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label"
+                                                            style="color: rgb(255, 224, 204)">2,00,000 Sqft</span></p>
+                                                </div><!--]-->
+                                            </div><!--]-->
+                                        </div>
+                                        <div
+                                            class="kmb-widget-col lg_w-1-3 w-full self-stretch kmb-self-stretch-img-col flex flex-col justify-between">
+                                            <!--[-->
+                                            <div class="w-full h-auto kmb-content-col"><!--[-->
+                                                <div data-width="407"
+                                                    class="kmb-widget-image kmb-widget-full-image kmb-widget-el-group">
+                                                    <img width="407" height="398" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="407" data-height="398"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:407px;max-height:398px;"
+                                                        src="assets/images/495966285_696870342750770_4462791372550337863_n_95d6b.jpg">
+                                                </div>
+                                                <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                                    data-max-chars="1200">
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">Mumbai
+                                                            Coastal Road</span></p>
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">2 Km -
+                                                            Imported Granite 60mm</span></p>
+                                                </div><!--]-->
+                                            </div>
+                                            <div class="w-full h-auto kmb-content-col"><!--[-->
+                                                <div data-width="407"
+                                                    class="kmb-widget-image kmb-widget-full-image kmb-widget-el-group">
+                                                    <img width="407" height="736" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="407" data-height="736"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:407px;max-height:736px;"
+                                                        src="assets/images/Screenshot_2025-12-03_at_5.42.57_PM_5446d.png">
+                                                </div>
+                                                <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                                    data-max-chars="1200">
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">Applaud
+                                                            38</span></p>
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">25,000
+                                                            Sqft</span></p>
+                                                </div><!--]-->
+                                            </div><!--]-->
+                                        </div>
+                                        <div
+                                            class="kmb-widget-col lg_w-1-3 w-full self-stretch kmb-self-stretch-img-col flex flex-col justify-between">
+                                            <!--[-->
+                                            <div class="w-full h-auto kmb-content-col"><!--[-->
+                                                <div data-width="407"
+                                                    class="kmb-widget-image kmb-widget-full-image kmb-widget-el-group">
+                                                    <img width="407" height="736" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="407" data-height="736"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:407px;max-height:736px;"
+                                                        src="assets/images/JLL_Mumbai_Minerva_6668_EXT_1_e9198.webp">
+                                                </div>
+                                                <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                                    data-max-chars="1200">
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label"
+                                                            style="color: #ffe0cc">Lokhandwala Minerva</span></p>
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">2,00,000
+                                                            Sqft</span></p>
+                                                </div><!--]-->
+                                            </div>
+                                            <div class="w-full h-auto kmb-content-col"><!--[-->
+                                                <div data-width="407"
+                                                    class="kmb-widget-image kmb-widget-full-image kmb-widget-el-group">
+                                                    <img width="407" height="398" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="407" data-height="398"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:407px;max-height:398px;"
+                                                        src="assets/images/Isha-Ambani-house-photos_85ba4.jpg"></div>
+                                                <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                                    data-max-chars="1200">
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">Piramal
+                                                            House</span></p>
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">50,000
+                                                            Sqft</span></p>
+                                                </div><!--]-->
+                                            </div><!--]-->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><!--]-->
+                    </div><!--]-->
+                </div>
+                <div class="kmb-page-widget kmb-page-widget-background-1 kmb-site-widget-has-color kmb-site-widget-has-background-color kmb-site-widget-has-secondary-bg gallery gallery-t9 gallery-t9-v1"
+                    style="padding-top:38px;padding-bottom:38px;--widget-bg:#856a59ff;--widget-title-color:#b8928d;--widget-sub-title-color:#B8918D;--widget-description-color:#000000;--widget-secondary-bg:rgba(255,224,204, 1);background:linear-gradient(#856a59ff), #FFFFFF;"
+                    id="GallerySettingsT9V1_4453435193771"><!----><!--[-->
+                    <div class="relative kmb-widget-container-fluid kmb-widget-container-fluid-frame"><!--[-->
+                        <div class="kmb-widget-content kmb-gallery-content">
+                            <div class="kmb-widget-titles-info text-left lg_w-1-2 w-full"><!----></div>
+                            <div class="kmb-widget-row justify-center">
+                                <div class="lg_w-1-4 w-full kmb-widget-col kmb-lg-widget-col-group">
+                                    <div class="flex flex-col h-full kmb-first-col">
+                                        <div
+                                            class="kmb-gallery-info-block kmb-widget-bg flex flex-col justify-center h-full px-8 py-5 kmb-widget-col-group">
+                                            <!--[--><!---->
+                                            <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-left mb-0"
+                                                data-max-chars="150">
+                                                <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir="">With every
+                                                    marble project, we go beyond supply —we guide you to save cost,
+                                                    time, and effort,making the journey as seamless and luxurious as the
+                                                    stone.</p>
+                                            </div><!--]-->
+                                        </div>
+                                        <div data-width="415"
+                                            class="kmb-widget-image kmb-single-gallery-item kmb-widget-full-image kmb-widget-el-group">
+                                            <img width="415" height="736" data-nuxt-img=""
+                                                onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                alt="Massano Marmo" data-width="415" data-height="736"
+                                                class="kmb-widget-image-item kmb-widget-type-image"
+                                                style="max-width:415px;max-height:736px;"
+                                                src="assets/images/Marquis_Beach_Resort_5765b.png"></div>
+                                        <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                            data-max-chars="1200">
+                                            <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                    class="kmb-color-tag-label" style="color: #ffe0cc">Marquis Beach
+                                                    Resort</span></p>
+                                            <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                    class="kmb-color-tag-label" style="color: #ffe0cc">1,00,000
+                                                    Sqft</span></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="lg_w-3-4 w-full kmb-widget-col">
+                                    <div class="kmb-widget-row kmb-gallery-row h-full">
+                                        <div
+                                            class="kmb-widget-col lg_w-1-3 w-full self-stretch kmb-self-stretch-img-col flex flex-col justify-between">
+                                            <!--[-->
+                                            <div class="w-full h-auto kmb-content-col"><!--[-->
+                                                <div data-width="407"
+                                                    class="kmb-widget-image kmb-widget-full-image kmb-widget-el-group">
+                                                    <img width="407" height="736" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="407" data-height="736"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:407px;max-height:736px;"
+                                                        src="assets/images/3ae425186bb340d2abb271880e12f90d.large_77577.webp">
+                                                </div>
+                                                <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                                    data-max-chars="1200">
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">Lodha
+                                                            World One</span></p>
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label"
+                                                            style="color: #ffe0cc">1,75,000/-</span></p>
+                                                </div><!--]-->
+                                            </div>
+                                            <div class="w-full h-auto kmb-content-col"><!--[-->
+                                                <div data-width="407"
+                                                    class="kmb-widget-image kmb-widget-full-image kmb-widget-el-group">
+                                                    <img width="407" height="398" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="407" data-height="398"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:407px;max-height:398px;"
+                                                        src="assets/images/1400__1519912295_1373721_1500_1125_45307.jpg">
+                                                </div>
+                                                <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                                    data-max-chars="1200">
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">Bamboo
+                                                            Hotels By Prestige Group</span></p>
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">25,000
+                                                            sqft</span></p>
+                                                </div><!--]-->
+                                            </div><!--]-->
+                                        </div>
+                                        <div
+                                            class="kmb-widget-col lg_w-1-3 w-full self-stretch kmb-self-stretch-img-col flex flex-col justify-between">
+                                            <!--[-->
+                                            <div class="w-full h-auto kmb-content-col"><!--[-->
+                                                <div data-width="407"
+                                                    class="kmb-widget-image kmb-widget-full-image kmb-widget-el-group">
+                                                    <img width="407" height="398" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="407" data-height="398"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:407px;max-height:398px;"
+                                                        src="assets/images/4-66_6a852.jpg"></div>
+                                                <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                                    data-max-chars="1200">
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">Exquisite
+                                                            by Oberoi Realty</span></p>
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">1,50,000
+                                                            Sqft </span></p>
+                                                </div><!--]-->
+                                            </div>
+                                            <div class="w-full h-auto kmb-content-col"><!--[-->
+                                                <div data-width="407"
+                                                    class="kmb-widget-image kmb-widget-full-image kmb-widget-el-group">
+                                                    <img width="407" height="736" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="407" data-height="736"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:407px;max-height:736px;"
+                                                        src="assets/images/2_28e5a.webp"></div>
+                                                <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                                    data-max-chars="1200">
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">Omkar
+                                                            1973</span></p>
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">80,000
+                                                            Sqft</span></p>
+                                                </div><!--]-->
+                                            </div><!--]-->
+                                        </div>
+                                        <div
+                                            class="kmb-widget-col lg_w-1-3 w-full self-stretch kmb-self-stretch-img-col flex flex-col justify-between">
+                                            <!--[-->
+                                            <div class="w-full h-auto kmb-content-col"><!--[-->
+                                                <div data-width="407"
+                                                    class="kmb-widget-image kmb-widget-full-image kmb-widget-el-group">
+                                                    <img width="407" height="736" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="407" data-height="736"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:407px;max-height:736px;"
+                                                        src="assets/images/Crown-ins_bccd6.jpg"></div>
+                                                <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                                    data-max-chars="1200">
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">Rustomjee
+                                                            Crown</span></p>
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label" style="color: #ffe0cc">75,000
+                                                            Sqft</span></p>
+                                                </div><!--]-->
+                                            </div>
+                                            <div class="w-full h-auto kmb-content-col"><!--[-->
+                                                <div data-width="407"
+                                                    class="kmb-widget-image kmb-widget-full-image kmb-widget-el-group">
+                                                    <img width="407" height="398" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="407" data-height="398"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:407px;max-height:398px;"
+                                                        src="assets/images/Le_meridien_Riverfront-scaled_a9009.jpg">
+                                                </div>
+                                                <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2 text-center mb-0"
+                                                    data-max-chars="1200">
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label"
+                                                            style="color: rgb(255, 224, 204)">Le Méridien Paro,
+                                                            Riverfront</span></p>
+                                                    <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                            class="kmb-color-tag-label"
+                                                            style="color: rgb(255, 224, 204)">10,000 Sqft</span></p>
+                                                </div><!--]-->
+                                            </div><!--]-->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><!--]-->
+                    </div><!--]-->
+                </div>
+                <div class="kmb-page-widget kmb-site-widget-has-color kmb-site-widget-has-background-color kmb-site-widget-has-secondary-bg logos logos-t1 logos-t1-v1"
+                    style="padding-top:38px;padding-bottom:38px;--widget-bg:#856c5bff;--widget-title-color:#ebe4dfff;--widget-description-color:#ebe4dfff;--widget-sub-title-color:#ebe4dfff;--widget-divider-color:#ebe4dfff;--widget-secondary-bg:#ffe0cc;background:linear-gradient(#856c5bff), #FFFFFF;"
+                    id="LogosSettingsT1V1_4644890303771"><!----><!--[-->
+                    <div class="relative kmb-widget-container"><!--[-->
+                        <div class="kmb-widget-content logos-content">
+                            <div class="kmb-widget-logos-title-content text-center kmb-widget-col-2xl-group">
+                                <div
+                                    class="kmb-widget-aligment-wrap kmb-widget-titles-info kmb-widget-logos-titles-info">
+                                    <!--[--><!--[--><!---->
+                                    <h2 class="kmb-widget-rich-text kmb-widget-title kmb-widget-title-h1 kmb-widget-title-no-divider"
+                                        data-max-chars="150">Our clients</h2>
+                                    <div class="kmb-widget-rich-text kmb-widget-description kmb-widget-text-body2"
+                                        data-max-chars="1200">
+                                        <p class="kmb-live-tag-label kmb-rich-text-paragraph" dir=""><span
+                                                style="font-size: 16px; font-family: var(--primaryFont)"
+                                                data-text-size="16px" class="kmb-rich-text"
+                                                data-text-family="var(--primaryFont)">Our clients section is dedicated
+                                                to showcasing the amazing projects that our customers have been able to
+                                                create with our building materials. From small-scale renovations to
+                                                grand scale constructions, this page showcases the unique applications
+                                                of our products and celebrates the success stories of our customers.
+                                                With an ever growing selection of projects, our clients section will
+                                                provide inspiration for your next project!</span></p>
+                                    </div><!--]--><!--]-->
+                                </div>
+                            </div>
+                            <div class="kmb-site-slider kmb-slider kmb-site-slider-animation-type-default has-indicators kmb-site-slider-mouse-drag kmb-site-slider-infinite-scroll kmb-widget-slider-row kmb-site-slider-navigation-bottom kmb-slider-inside-arrow-navigation kmb-site-slider-pagination-lg-group"
+                                data-slider-items-to-show="6" tabindex="0">
+                                <div class="kmb-slider-stage-outer kmb-site-slider-stage-outer">
+                                    <div style="transform: translate3d(0px, 0, 0);  transition: none"
+                                        data-slider-transition="400" class="kmb-slider-stage kmb-site-slider-stage">
+                                        <!--[-->
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="-7" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="-6" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="-5" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="-4" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2_3.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="-3" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2_3_4.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="-2" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2_3_4_5.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone is-prev kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="-1" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2_3_4_5_6.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div><!--]--><!--[--><!--[-->
+                                        <div class="kmb-site-slider-item kmb-slider-item is-active is-current kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="0" aria-hidden="false">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-active kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="1" aria-hidden="false">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-active kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="2" aria-hidden="false">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-active kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="3" aria-hidden="false">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2_3.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-active kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="4" aria-hidden="false">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2_3_4.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-active kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="5" aria-hidden="false">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2_3_4_5.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-next kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="6" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2_3_4_5_6.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div><!--]--><!--]--><!--[-->
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="7" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="8" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="9" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="10" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2_3.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="11" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2_3_4.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="12" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2_3_4_5.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div>
+                                        <div class="kmb-site-slider-item kmb-slider-item is-clone kmb-logos-item kmb-widget-col text-center"
+                                            style="width:16.666666666666668%;" data-slide-index="13" aria-hidden="true">
+                                            <div class="kmb-widget-logo-item"><!--[-->
+                                                <div data-width="160"
+                                                    class="kmb-widget-image kmb-logos-img kmb-image-center"><img
+                                                        width="160" height="160" data-nuxt-img=""
+                                                        onerror="this.setAttribute('data-error', 1)" loading="lazy"
+                                                        alt="Massano Marmo" data-width="160" data-height="160"
+                                                        class="kmb-widget-image-item kmb-widget-type-image"
+                                                        style="max-width:160px;max-height:160px;"
+                                                        src="assets/images/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d_1_2_3_4_5_6.png">
+                                                </div><!----><!--]-->
+                                            </div>
+                                        </div><!--]-->
+                                    </div><!---->
+                                </div>
+                                <div
+                                    class="kmb-site-slider-navigation slider-navigation kmb-site-arrow-slider-navigation arrow-slider-navigation flex items-center kmb-site-slider-navigation-circle-arrow">
+                                    <button class="kmb-slide-prev-btn slider-navigation-btn kmb-site-slider-nav-default"
+                                        style="color:#F4EEEA;border-color:#F4EEEA;" aria-label="prev"><i
+                                            class="kmb-slide-nav-btn-icon kmb-site-icon-angle-left"></i></button><button
+                                        class="kmb-slide-next-btn slider-navigation-btn kmb-site-slider-nav-default"
+                                        style="color:#F4EEEA;border-color:#F4EEEA;" aria-label="next"><i
+                                            class="kmb-slide-nav-btn-icon kmb-site-icon-angle-right"></i></button></div>
+                                <div
+                                    class="kmb-site-slider-pagination slider-navigation flex items-center kmb-site-slider-indicators kmb-site-slider-dots-indicators slider-indicators">
+                                    <div class="kmb-site-slider-indicators-wrapper slider-indicators-wrapper">
+                                        <!--[--><button aria-label="01" style="border-color:#213F99;background:#213F99;"
+                                            class="kmb-site-slider-indicator slider-indicator mx-2 active"><!----></button><button
+                                            aria-label="02" style="border-color:#213F99;"
+                                            class="kmb-site-slider-indicator slider-indicator mx-2"><!----></button><button
+                                            aria-label="03" style="border-color:#213F99;"
+                                            class="kmb-site-slider-indicator slider-indicator mx-2"><!----></button><button
+                                            aria-label="04" style="border-color:#213F99;"
+                                            class="kmb-site-slider-indicator slider-indicator mx-2"><!----></button><button
+                                            aria-label="05" style="border-color:#213F99;"
+                                            class="kmb-site-slider-indicator slider-indicator mx-2"><!----></button><button
+                                            aria-label="06" style="border-color:#213F99;"
+                                            class="kmb-site-slider-indicator slider-indicator mx-2"><!----></button><button
+                                            aria-label="07" style="border-color:#213F99;"
+                                            class="kmb-site-slider-indicator slider-indicator mx-2"><!----></button><!--]-->
+                                    </div>
+                                </div>
+                            </div>
+                        </div><!--]-->
+                    </div><!--]-->
+                </div><!--]-->
+            </div><!--]--><!--]--><!--]--><!--]-->
+        </main>
+        <footer class="kmb-site-footer relative kmb-footer-category-type-1 kmb-footer-variation-type-2">
+            <div class="kmb-site-footer-content kmb-site-widget kmb-widget-text-body2">
+                <div class="kmb-widget-container">
+                    <div class="kmb-widget-row kmb-footer-widget-row justify-between"><!--[-->
+                        <div
+                            class="lg_w-1-3 md_w-1-3 sm_w-1-2 w-full kmb-widget-col kmb-footer-column kmb-footer-logo-column center">
+                            <div class="kmb-site-logo kmb-site-footer-logo footer-logo"><a aria-current="page"
+                                    href="index.html"
+                                    class="router-link-active router-link-exact-active kmb-logo-link kmb-logo-type-1 kmb-logo-shape-type-rectangular kmb-logo-size-type-large kmb-footer-logo-link"><img
+                                        src="assets/images/Screenshot_2025-07-02_at_11.06.38_AM_24971.png"
+                                        class="kmb-site-logo-img kmb-widget-image-item-no-rounded"
+                                        alt="Massano Marmo"></a></div><!----><!---->
+                        </div>
+                        <div class="kmb-footer-bottom w-full left" hascopyright="false" hassocialnetworks="false">
+                            <!----></div><!--]-->
+                    </div>
+                </div>
+            </div>
+        </footer><!----><!----><!----><!----><span></span><!----><!----><!----><!----><!--]-->
+    </div>
+    <div id="teleports"></div>
+    <script>window.__NUXT__ = {}; window.__NUXT__.config = { public: { isProduction: true, buildVersion: "4fd3919d", editorUrl: "https://magic.hocoos.com", googleMapsKey: "AIzaSyBJ7aCUI4mf_-cX0CnDkwe8vU3L_evdW9M", staticFilesUrlPrefix: "https://img1.hocoos.com", loggerTokenTtl: 60, paymentStripeApiPublicKey: "pk_live_51I8jkVEbAYI9fSs2gUDGuvhsTOvzBegOWitjb2cHeHQBEKVxyYj03BxpzlZ3PRXrvWJpA1Ufa2aMdMxMUVNBL9XZ00bvVsVUOL", prometheus: { verbose: true, healthCheck: true, prometheusPath: "/metrics", healthCheckPath: "/health", disableRequestInterceptor: false }, i18n: { baseUrl: "", defaultLocale: "en-us", rootRedirect: "", redirectStatusCode: 302, skipSettingLocaleOnNavigate: false, locales: [{ name: "English", code: "en-us", language: "en-US" }, { name: "Spanish", code: "es-es", language: "es-ES" }, { name: "Ukrainian", code: "uk-ua", language: "uk-UA" }, { name: "Portuguese", code: "pt-pt", language: "pt-PT", iconCode: "pt" }, { name: "Portuguese (Brazil)", code: "pt-br", language: "pt-BR", iconCode: "br" }, { name: "Hebrew - Israel", code: "he-il", language: "he-IL", iconCode: "il", dir: "rtl" }, { name: "Chinese Traditional", code: "zh-hant", language: "zh-HANT", iconCode: "zh" }, { name: "Chinese Simplified", code: "zh-hans", language: "zh-HANS", iconCode: "zh" }, { name: "Japanese", code: "ja-jp", language: "ja-JP", iconCode: "jp" }, { name: "Korean", code: "ko-kr", language: "ko-KR", iconCode: "kr" }, { name: "German", code: "de-de", language: "de-DE", iconCode: "de" }, { name: "Italian", code: "it-it", language: "it-IT", iconCode: "it" }, { name: "French", code: "fr-fr", language: "fr-FR", iconCode: "fr" }, { name: "Polish", code: "pl-pl", language: "pl-PL", iconCode: "pl" }], detectBrowserLanguage: false, experimental: { localeDetector: "", typedPages: true, typedOptionsAndMessages: false, alternateLinkCanonicalQueries: true, devCache: false, cacheLifetime: "", stripMessagesPayload: false, preload: false, strictSeo: false, nitroContextDetection: true, httpCacheDuration: 10 }, domainLocales: { "en-us": { domain: "" }, "es-es": { domain: "" }, "uk-ua": { domain: "" }, "pt-pt": { domain: "" }, "pt-br": { domain: "" }, "he-il": { domain: "" }, "zh-hant": { domain: "" }, "zh-hans": { domain: "" }, "ja-jp": { domain: "" }, "ko-kr": { domain: "" }, "de-de": { domain: "" }, "it-it": { domain: "" }, "fr-fr": { domain: "" }, "pl-pl": { domain: "" } } } }, app: { baseURL: "/", buildId: "a673a72b-22c0-4b3b-8269-68493ea300d7", buildAssetsDir: "/_nuxt/", cdnURL: "" } }</script>
+    <script type="application/json" data-nuxt-data="nuxt-app" data-ssr="true"
+        id="__NUXT_DATA__">[["ShallowReactive",1],{"data":2,"state":655,"once":689,"_errors":690,"serverRendered":19,"path":692,"pinia":693},["ShallowReactive",3],{"page-465829-1":4},{"id":5,"name":6,"slug":7,"widgets":8,"pageType":17,"pageTemplateType":17,"isDeleted":42,"siteId":653,"seoSettings":654},2621287,"Home","home",[9,66,176,354,518],{"key":10,"name":11,"type":12,"settings":13,"isEnabled":19,"isHiddenOnMobile":42,"isEnabledTextAnimation":42,"isGeneric":42},13336965531621,"Banner/t1/v1",2,{"key":14,"image":15,"title":24,"subtitle":30,"imageStyle":35,"widgetType":37,"description":38,"primaryButton":43,"widgetCategory":54,"secondaryButton":55,"widgetTextColor":48,"widgetVariation":62,"widgetTopPadding":63,"isEnabledAnimation":19,"widgetBottomPadding":63,"widgetContainerType":53,"widgetBackgroundColor":64,"isEnabledParallaxEffect":19,"widgetCoverBackgroundColor":65},6561810083931,{"key":16,"type":17,"imageUrl":18,"isEnabled":19,"description":20},11487119648571,1,"/img/x-0/y-0/w-1920/h-728/u/100747/465829/Untitled_design_-_2025-09-12T132555.917_ee233.png",true,{"lczText":21,"maxChars":23,"isEnabled":19},{"lczKey":22},"cmcaao8vf01khv0y7uohulrqextky",1200,{"tag":25,"lczText":26,"maxChars":29,"isEnabled":19},"h2",{"lczKey":27,"lczValue":28},"lcz_cmcaao5vr3ives94yc7q971qr","\u003Cspan class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label kmb-rich-text\" style=\"color: #79611D; font-family: var(--primaryFont)\" data-text-family=\"var(--primaryFont)\">Exquisite Marble Collection\u003C/span>\u003C/span>",150,{"tag":31,"lczText":32,"maxChars":29,"isEnabled":19},"h3",{"lczKey":33,"lczValue":34},"lcz_cmcaao5vr3ivms94yn8hqt6p1","Transform Your Space with Timeless Elegance",{"isUserChange":19,"opacityPercentage":36},"30","BannerSettingsT1",{"lczText":39,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":40,"lczValue":41},"lcz_cmcaao5vr3ivus94yid1azujk","\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label kmb-rich-text\" style=\"color: #193660; font-family: var(--secondaryFont)\" data-text-family=\"var(--secondaryFont)\">\u003Cstrong>From classic hues to captivating patterns, our marble tiles are the perfect choice for elevating interiors, creating a sophisticated ambiance, and showcasing superior craftsmanship.\u003C/strong>\u003C/span>\u003C/p>",false,{"page":44,"type":17,"style":47,"lczText":50,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":12,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"id":45,"slug":46,"linkType":12},258414,"natural-stone",{"hoverColor":48,"backgroundColor":49,"hoverBorderColor":49,"hoverBackgroundColor":49},"#ebe4dfff","#856c5bff",{"lczKey":51,"lczValue":52},"lcz_clfqsldod5s59014z2qnibr4j","Learn More",3,"BannerSettings",{"page":56,"type":17,"style":57,"lczText":58,"urlType":17,"isEnabled":42,"labelType":17,"contactType":53,"elementType":53,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":61},{"linkType":17},{},{"lczKey":59,"lczValue":60},"lcz_clfqsldod5s5b014zoglwe9fh","Buy Now",9,"BannerSettingsT1V1",0,"#ffe0cc00","#856c5b",{"key":67,"name":68,"type":69,"settings":70,"isEnabled":19,"isHiddenOnMobile":42,"isGeneric":42},7296163453881,"Services/t9/v1",15,{"key":71,"items":72,"widgetType":170,"widgetCategory":171,"widgetTextColor":48,"widgetVariation":172,"widgetTopPadding":173,"isEnabledAnimation":19,"widgetBottomPadding":173,"widgetContainerType":53,"widgetBackgroundColor":49,"multiEnableWidgetElements":174},3056046658071,[73,101,124,147],{"key":74,"image":75,"price":83,"button":86,"description":92,"serviceName":96},13203675567171,{"key":76,"type":17,"imageUrl":77,"imageLink":78,"isEnabled":19,"description":80},6244983249991,"/img-pack/296/pack2icon8.png",{"page":79,"type":17,"urlType":17,"isTargetBlank":42},{"linkType":17},{"lczText":81,"maxChars":23,"isEnabled":19},{"lczKey":82},"cmcaao8vh01qe7ep1kz3t4wdsw79s",{"amount":84,"currency":85,"isEnabled":42},100,"USD",{"page":87,"type":17,"style":88,"lczText":89,"urlType":17,"isEnabled":42,"labelType":17,"contactType":53,"elementType":12,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":90,"lczValue":91},"cmcaao8vh01qlzc09ohohx8nfs2ds","Button",{"lczText":93,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":94,"lczValue":95},"cmcaao8vh01qi1vb0guarlo738rgg","Description text",{"tag":97,"lczText":98,"maxChars":29,"isEnabled":19},"h4",{"lczKey":99,"lczValue":100},"lcz_cmcaajbp633fhs94yjhgvarn8","Custom Marble Design Consultation",{"key":102,"image":103,"price":111,"button":112,"description":117,"serviceName":120},12664473686081,{"key":104,"type":17,"imageUrl":105,"imageLink":106,"isEnabled":19,"description":108},17155762058091,"/img-pack/296/pack2icon7.png",{"page":107,"type":17,"urlType":17,"isTargetBlank":42},{"linkType":17},{"lczText":109,"maxChars":23,"isEnabled":19},{"lczKey":110},"cmcaao8vh01qm03s01dngn142zosp",{"amount":84,"currency":85,"isEnabled":42},{"page":113,"type":17,"style":114,"lczText":115,"urlType":17,"isEnabled":42,"labelType":17,"contactType":53,"elementType":12,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":116,"lczValue":91},"cmcaao8vh01qtjbo4mw77v25w101x",{"lczText":118,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":119,"lczValue":95},"cmcaao8vh01qqbl6ceq0k2f8zxzga",{"tag":97,"lczText":121,"maxChars":29,"isEnabled":19},{"lczKey":122,"lczValue":123},"lcz_cmcaajbp633fjs94yi79x4k76","Marble Installation Services",{"key":125,"image":126,"price":134,"button":135,"description":140,"serviceName":143},14271738899971,{"key":127,"type":17,"imageUrl":128,"imageLink":129,"isEnabled":19,"description":131},11230839957301,"/img-pack/296/pack2icon6.png",{"page":130,"type":17,"urlType":17,"isTargetBlank":42},{"linkType":17},{"lczText":132,"maxChars":23,"isEnabled":19},{"lczKey":133},"cmcaao8vh01qufxnnnrr7x74d13iy",{"amount":84,"currency":85,"isEnabled":42},{"page":136,"type":17,"style":137,"lczText":138,"urlType":17,"isEnabled":42,"labelType":17,"contactType":53,"elementType":12,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":139,"lczValue":91},"cmcaao8vh01r1ulbezi13q251vq1g",{"lczText":141,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":142,"lczValue":95},"cmcaao8vh01qy6a2y1or5z3qlxnwa",{"tag":97,"lczText":144,"maxChars":29,"isEnabled":19},{"lczKey":145,"lczValue":146},"lcz_cmcaajbp633fls94y6wlr1w02","Marble Maintenance and Restoration",{"key":148,"image":149,"price":157,"button":158,"description":163,"serviceName":166},17126719188231,{"key":150,"type":17,"imageUrl":151,"imageLink":152,"isEnabled":19,"description":154},14921997637451,"/img-pack/296/pack2icon5.png",{"page":153,"type":17,"urlType":17,"isTargetBlank":42},{"linkType":17},{"lczText":155,"maxChars":23,"isEnabled":19},{"lczKey":156},"cmcaao8vh01r2992ami8voptlhjt5",{"amount":84,"currency":85,"isEnabled":42},{"page":159,"type":17,"style":160,"lczText":161,"urlType":17,"isEnabled":42,"labelType":17,"contactType":53,"elementType":12,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":162,"lczValue":91},"cmcaao8vh01r9ejcwbooz6conrrs7",{"lczText":164,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":165,"lczValue":95},"cmcaao8vh01r6hty5uxe0xvmvwzux",{"tag":97,"lczText":167,"maxChars":29,"isEnabled":19},{"lczKey":168,"lczValue":169},"lcz_cmcaajbp633fns94yiud3cc2v","Marble Furniture and Décor","ServicesSettingsT9","ServicesSettings","ServicesSettingsT9V1",38,{"serviceName":175},{"isEnabled":19},{"key":177,"name":178,"type":179,"settings":180,"isEnabled":19,"isHiddenOnMobile":42,"isEnabledTextAnimation":42,"isGeneric":42},13178424163481,"Gallery/t9/v1",10,{"key":181,"items":182,"title":325,"subtitle":329,"widgetType":333,"description":334,"widgetCategory":338,"widgetVariation":339,"widgetTextStyles":340,"widgetTopPadding":173,"isEnabledAnimation":19,"widgetBottomPadding":173,"widgetContainerType":53,"isEnabledImagePreview":344,"widgetBackgroundStyles":345,"multiEnableWidgetElements":351,"widgetSecondaryBackgroundStyles":353},"5163254181571",[183,205,225,245,265,285,305],{"key":184,"image":185,"imagelink":196,"description":201},"10624026911511",{"key":186,"type":17,"imageUrl":187,"imageLink":188,"isEnabled":19,"description":193},11202192328541,"/img/x-2/y-178/w-930/h-1649/q-100/f-webp/fitp-centre/u/100747/465829/4444_ae638.png",{"page":189,"type":17,"popUp":63,"lczText":190,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":191,"lczValue":192},"cmiodk3d000257990qmwbobm9q94r","",{"lczText":194,"maxChars":23,"isEnabled":19},{"lczKey":195,"lczValue":192},"cmiodk3d00023ec3mg75axed7lxf0",{"page":197,"type":17,"style":198,"lczText":199,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":200,"lczValue":91},"cmiodk3d00026pbhe5dumn3qd3skq",{"lczText":202,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":204},"lcz_clfqsldof5sdn014zc44n4ui6","\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">VADI Lake Mulshi\u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">60,000 Sqft\u003C/span>\u003C/p>",{"key":206,"image":207,"imagelink":217,"description":222},"14808693524801",{"key":208,"type":17,"imageUrl":209,"imageLink":210,"isEnabled":19,"description":214},5433229303181,"/img/x-0/y-6/w-658/h-1190/q-100/f-webp/fitp-centre/u/100747/465829/Screenshot_2025-12-02_at_5.48.40_PM_394df.png",{"page":211,"type":17,"popUp":63,"lczText":212,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":213,"lczValue":192},"cmiodk3d0002a2n56ce6tkvmtz9ie",{"lczText":215,"maxChars":23,"isEnabled":19},{"lczKey":216,"lczValue":192},"cmiodk3d00028p2mu9lwb0yswcb25",{"page":218,"type":17,"style":219,"lczText":220,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":221,"lczValue":91},"cmiodk3d0002b9u2zdn5xiu1xt6pn",{"lczText":223,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":224},"\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">Salsette 27 \u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">4,50,000 Sqft\u003C/span>\u003C/p>",{"key":226,"image":227,"imagelink":237,"description":242},"3563851825461",{"key":228,"type":17,"imageUrl":229,"imageLink":230,"isEnabled":19,"description":234},3170697484381,"/img/x-50/y--4/w-784/h-767/q-100/f-webp/fitp-centre/u/100747/465829/Navi-Mumbai-International-Airport_85b38.jpg",{"page":231,"type":17,"popUp":63,"lczText":232,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":233,"lczValue":192},"cmiodk3d0002fu2bklutc1pe7tgq8",{"lczText":235,"maxChars":23,"isEnabled":19},{"lczKey":236,"lczValue":192},"cmiodk3d0002dcostubbrowzgid7y",{"page":238,"type":17,"style":239,"lczText":240,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":241,"lczValue":91},"cmiodk3d0002gas08pbusnhie6lk5",{"lczText":243,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":244},"\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: rgb(255, 224, 204)\">Navi Mumbai International Ariport\u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: rgb(255, 224, 204)\">2,00,000 Sqft\u003C/span>\u003C/p>",{"key":246,"image":247,"imagelink":257,"description":262},"2228911643241",{"key":248,"type":17,"imageUrl":249,"imageLink":250,"isEnabled":19,"description":254},10490551502321,"/img/x-0/y-236/w-1080/h-1056/q-100/f-webp/fitp-centre/u/100747/465829/495966285_696870342750770_4462791372550337863_n_95d6b.jpg",{"page":251,"type":17,"popUp":63,"lczText":252,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":253,"lczValue":192},"cmiodk3d0002kfmfnwp5r3zoq1cwy",{"lczText":255,"maxChars":23,"isEnabled":19},{"lczKey":256,"lczValue":192},"cmiodk3d0002i2b0io6oswlib0chu",{"page":258,"type":17,"style":259,"lczText":260,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":261,"lczValue":91},"cmiodk3d0002lm6vhl20rorqfjnyb",{"lczText":263,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":264},"\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">Mumbai Coastal Road\u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">2 Km - Imported Granite 60mm\u003C/span>\u003C/p>",{"key":266,"image":267,"imagelink":277,"description":282},"801336304371",{"key":268,"type":17,"imageUrl":269,"imageLink":270,"isEnabled":19,"description":274},9559587298271,"/img/x-122/y-0/w-422/h-764/q-100/f-webp/fitp-centre/u/100747/465829/Screenshot_2025-12-03_at_5.42.57_PM_5446d.png",{"page":271,"type":17,"popUp":63,"lczText":272,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":273,"lczValue":192},"cmiodk3d0002pj7btx7lvff4ae0it",{"lczText":275,"maxChars":23,"isEnabled":19},{"lczKey":276,"lczValue":192},"cmiodk3d0002n0d21d6mmo5u1sot6",{"page":278,"type":17,"style":279,"lczText":280,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":281,"lczValue":91},"cmiodk3d0002q67hvlfmeylabpw9l",{"lczText":283,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":284},"\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">Applaud 38\u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">25,000 Sqft\u003C/span>\u003C/p>",{"key":286,"image":287,"imagelink":297,"description":302},"13730353485041",{"key":288,"type":17,"imageUrl":289,"imageLink":290,"isEnabled":19,"description":294},294137445361,"/img/x-634/y-0/w-866/h-1567/q-100/f-webp/fitp-centre/u/100747/465829/JLL_Mumbai_Minerva_6668_EXT_1_e9198.webp",{"page":291,"type":17,"popUp":63,"lczText":292,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":293,"lczValue":192},"cmiodk3d0002ue51i1xw1aplmr339",{"lczText":295,"maxChars":23,"isEnabled":19},{"lczKey":296,"lczValue":192},"cmiodk3d0002ss2fp0u8cvj68jy12",{"page":298,"type":17,"style":299,"lczText":300,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":301,"lczValue":91},"cmiodk3d0002vjux5uomy7x9esgmz",{"lczText":303,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":304},"\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">Lokhandwala Minerva\u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">2,00,000 Sqft\u003C/span>\u003C/p>",{"key":306,"image":307,"imagelink":317,"description":322},"11241072640161",{"key":308,"type":17,"imageUrl":309,"imageLink":310,"isEnabled":19,"description":314},594058703131,"/img/x-27/y-1/w-469/h-459/q-100/f-webp/fitp-centre/u/100747/465829/Isha-Ambani-house-photos_85ba4.jpg",{"page":311,"type":17,"popUp":63,"lczText":312,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":313,"lczValue":192},"cmiodk3d0002zwloo2wugst920cdr",{"lczText":315,"maxChars":23,"isEnabled":19},{"lczKey":316,"lczValue":192},"cmiodk3d0002xenm32vw0lv8tnfc6",{"page":318,"type":17,"style":319,"lczText":320,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":321,"lczValue":91},"cmiodk3d00030cgqs28gxnshbq1jk",{"lczText":323,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":324},"\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">Piramal House\u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">50,000 Sqft\u003C/span>\u003C/p>",{"tag":25,"lczText":326,"maxChars":29,"isEnabled":19},{"lczKey":327,"lczValue":328},"lcz_clfqsldof5sdf014zkmitv7wc","\u003Cspan class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">Projects\u003C/span>\u003C/span>",{"tag":31,"lczText":330,"maxChars":29,"isEnabled":19},{"lczKey":331,"lczValue":332},"lcz_clfqsldof5sdj014zg028td5r","\u003Cspan class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">Building Landmark Spaces With Mossano Marmo\u003C/span>","GallerySettingsT9",{"lczText":335,"maxChars":29,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":336,"lczValue":337},"lcz_14355664977771","\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">Proud to have partnered with top builders and developers, supplying premium marble across multiple large-scale residential and commercial towers.\u003C/p>","GallerySettings","GallerySettingsT9V1",{"titleColor":341,"subTitleColor":342,"descriptionColor":343},"#b8928d","#B8918D","#000000",{"isEnabled":19},{"type":17,"color":346,"imageOverlay":347},"#856a59ff",{"blur":17,"color":348,"gradient":349,"overlayType":17,"isUserChange":42,"opacityPercentage":350},"#ffe0cc",{},70,{"description":352},{"isEnabled":19},{"color":348},{"key":355,"name":178,"type":179,"settings":356,"isEnabled":19,"isHiddenOnMobile":42,"isEnabledTextAnimation":42,"isGeneric":42},4453435193771,{"key":357,"items":358,"title":499,"subtitle":502,"widgetType":333,"description":505,"widgetCategory":338,"widgetVariation":339,"widgetTextStyles":509,"widgetTopPadding":173,"isEnabledAnimation":19,"widgetBottomPadding":173,"widgetContainerType":53,"isEnabledImagePreview":510,"widgetBackgroundStyles":511,"multiEnableWidgetElements":515,"widgetSecondaryBackgroundStyles":517},"3685143826261",[359,379,399,419,439,459,479],{"key":360,"image":361,"imagelink":371,"description":376},"17243412004351",{"key":362,"type":17,"imageUrl":363,"imageLink":364,"isEnabled":19,"description":368},5398415090171,"/img/x--1/y-0/w-934/h-1656/q-100/f-webp/fitp-centre/u/100747/465829/Marquis_Beach_Resort_5765b.png",{"page":365,"type":17,"popUp":63,"lczText":366,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":367,"lczValue":192},"cmittz29l001hb22v5p23igdza9vj",{"lczText":369,"maxChars":23,"isEnabled":19},{"lczKey":370,"lczValue":192},"cmittz29l001fj6ybmmsslt1c65t2",{"page":372,"type":17,"style":373,"lczText":374,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":375,"lczValue":91},"cmittz29l001iw7x8t6dcbc6z90aq",{"lczText":377,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":378},"\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">Marquis Beach Resort\u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">1,00,000 Sqft\u003C/span>\u003C/p>",{"key":380,"image":381,"imagelink":391,"description":396},"3795599185191",{"key":382,"type":17,"imageUrl":383,"imageLink":384,"isEnabled":19,"description":388},8395070172181,"/img/x-126/y-94/w-551/h-997/q-100/f-webp/fitp-centre/u/100747/465829/3ae425186bb340d2abb271880e12f90d.large_77577.webp",{"page":385,"type":17,"popUp":63,"lczText":386,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":387,"lczValue":192},"cmittz29l001m2jw48s2q52dqzehw",{"lczText":389,"maxChars":23,"isEnabled":19},{"lczKey":390,"lczValue":192},"cmittz29l001k1lrrfx3kfkxg56ef",{"page":392,"type":17,"style":393,"lczText":394,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":395,"lczValue":91},"cmittz29l001n7hl1unq4i3ppxawa",{"lczText":397,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":398},"\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">Lodha World One\u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">1,75,000/-\u003C/span>\u003C/p>",{"key":400,"image":401,"imagelink":411,"description":416},"2368057101101",{"key":402,"type":17,"imageUrl":403,"imageLink":404,"isEnabled":19,"description":408},2265112872451,"/img/x-126/y-2/w-511/h-500/q-100/f-webp/fitp-centre/u/100747/465829/1400__1519912295_1373721_1500_1125_45307.jpg",{"page":405,"type":17,"popUp":63,"lczText":406,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":407,"lczValue":192},"cmittz29l001rz40jjuyd997rpreo",{"lczText":409,"maxChars":23,"isEnabled":19},{"lczKey":410,"lczValue":192},"cmittz29l001puy4mkxismqd6xn1z",{"page":412,"type":17,"style":413,"lczText":414,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":415,"lczValue":91},"cmittz29l001symfvyfc6np5wxfpc",{"lczText":417,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":418},"\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">Bamboo Hotels By Prestige Group\u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">25,000 sqft\u003C/span>\u003C/p>",{"key":420,"image":421,"imagelink":431,"description":436},"16918002349741",{"key":422,"type":17,"imageUrl":423,"imageLink":424,"isEnabled":19,"description":428},7026409135031,"/img/x-0/y-20/w-1080/h-1056/q-100/f-webp/fitp-centre/u/100747/465829/4-66_6a852.jpg",{"page":425,"type":17,"popUp":63,"lczText":426,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":427,"lczValue":192},"cmittz29l001wh8epcq26gg22e35h",{"lczText":429,"maxChars":23,"isEnabled":19},{"lczKey":430,"lczValue":192},"cmittz29l001us44t68ig7488xpya",{"page":432,"type":17,"style":433,"lczText":434,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":435,"lczValue":91},"cmittz29l001xjlcsoupxczmrk9ee",{"lczText":437,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":438},"\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">Exquisite by Oberoi Realty\u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">1,50,000 Sqft \u003C/span>\u003C/p>",{"key":440,"image":441,"imagelink":451,"description":456},"10514882779941",{"key":442,"type":17,"imageUrl":443,"imageLink":444,"isEnabled":19,"description":448},17231196009161,"/img/x-582/y-0/w-388/h-703/q-100/f-webp/fitp-centre/u/100747/465829/2_28e5a.webp",{"page":445,"type":17,"popUp":63,"lczText":446,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":447,"lczValue":192},"cmittz29l0021gndez9qo044uy7it",{"lczText":449,"maxChars":23,"isEnabled":19},{"lczKey":450,"lczValue":192},"cmittz29l001z50hmg39e96dkd31k",{"page":452,"type":17,"style":453,"lczText":454,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":455,"lczValue":91},"cmittz29l0022pbszmjytn1m0zazh",{"lczText":457,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":458},"\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">Omkar 1973\u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">80,000 Sqft\u003C/span>\u003C/p>",{"key":460,"image":461,"imagelink":471,"description":476},"6441920382551",{"key":462,"type":17,"imageUrl":463,"imageLink":464,"isEnabled":19,"description":468},15533739862631,"/img/x-580/y-12/w-442/h-800/q-100/f-webp/fitp-centre/u/100747/465829/Crown-ins_bccd6.jpg",{"page":465,"type":17,"popUp":63,"lczText":466,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":467,"lczValue":192},"cmittz29l0026f85h4hnnlltp0d9w",{"lczText":469,"maxChars":23,"isEnabled":19},{"lczKey":470,"lczValue":192},"cmittz29l0024zwrzjei2ewgexd96",{"page":472,"type":17,"style":473,"lczText":474,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":475,"lczValue":91},"cmittz29l00276w0ugcarqb24pnv3",{"lczText":477,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":478},"\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">Rustomjee Crown\u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: #ffe0cc\">75,000 Sqft\u003C/span>\u003C/p>",{"key":480,"image":481,"imagelink":491,"description":496},"13760036958461",{"key":482,"type":17,"imageUrl":483,"imageLink":484,"isEnabled":19,"description":488},13141368397401,"/img/x-0/y-0/w-1920/h-1877/q-100/f-webp/fitp-centre/u/100747/465829/Le_meridien_Riverfront-scaled_a9009.jpg",{"page":485,"type":17,"popUp":63,"lczText":486,"urlType":17,"labelType":17,"externalLink":192,"isTargetBlank":42},{"linkType":17},{"lczKey":487,"lczValue":192},"cmittz29l002b7pxgnoxls4kux1v3",{"lczText":489,"maxChars":23,"isEnabled":19},{"lczKey":490,"lczValue":192},"cmittz29l0029b4z64we646229tpu",{"page":492,"type":17,"style":493,"lczText":494,"urlType":17,"isEnabled":19,"labelType":17,"contactType":53,"elementType":17,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":495,"lczValue":91},"cmittz29l002c37wk435pn6fm9y8h",{"lczText":497,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":203,"lczValue":498},"\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: rgb(255, 224, 204)\">Le Méridien Paro, Riverfront\u003C/span>\u003C/p>\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan class=\"kmb-color-tag-label\" style=\"color: rgb(255, 224, 204)\">10,000 Sqft\u003C/span>\u003C/p>",{"tag":25,"lczText":500,"maxChars":29,"isEnabled":42},{"lczKey":327,"lczValue":501},"\u003Cspan class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003C/span>",{"tag":31,"lczText":503,"maxChars":29,"isEnabled":42},{"lczKey":331,"lczValue":504},"\u003Cp class=\"kmb-rich-text-paragraph\">Discover everything about us\u003C/p>",{"lczText":506,"maxChars":29,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":507,"lczValue":508},"lcz_4348059856731","\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">With every marble project, we go beyond supply —we guide you to save cost, time, and effort,making the journey as seamless and luxurious as the stone.\u003C/p>",{"titleColor":341,"subTitleColor":342,"descriptionColor":343},{"isEnabled":19},{"type":17,"color":346,"imageOverlay":512},{"blur":17,"color":513,"gradient":514,"overlayType":17,"isUserChange":42,"opacityPercentage":350},"#ffbb8f",{},{"description":516},{"isEnabled":19},{"color":348},{"key":519,"name":520,"type":521,"settings":522,"isEnabled":19,"isHiddenOnMobile":42,"isGeneric":42},4644890303771,"Logos/t1/v1",11,{"key":523,"items":524,"title":636,"widgetType":640,"description":641,"sliderSettings":645,"widgetCategory":649,"widgetTextColor":48,"widgetVariation":650,"widgetTopPadding":173,"isEnabledAnimation":19,"widgetBottomPadding":173,"widgetContainerType":12,"widgetBackgroundColor":49,"multiEnableWidgetElements":651},13428121872791,[525,542,558,574,590,606,622],{"key":526,"image":527,"button":535},15652205355601,{"key":528,"type":17,"imageUrl":529,"imageLink":530,"isEnabled":19,"description":532},14560619291381,"/img/x-34/y-44/w-249/h-249/u/100747/465829/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d.png",{"page":531,"type":17,"urlType":17,"isTargetBlank":42},{"linkType":17},{"lczText":533,"maxChars":23,"isEnabled":19},{"lczKey":534},"cmcaao8vi01uybsrhxpv4z2649w69",{"page":536,"type":12,"style":537,"lczText":538,"urlType":12,"isEnabled":42,"labelType":17,"contactType":53,"externalLink":541,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":539,"lczValue":540},"lcz_clfqsldof5sdt014z4uafsttj","\u003Cp class=\"kmb-rich-text-paragraph\">Company name 1\u003C/p>","https://hocoos.com",{"key":543,"image":544,"button":552},10272817657321,{"key":545,"type":17,"imageUrl":546,"imageLink":547,"isEnabled":19,"description":549},3600962029581,"/img/x-371/y-34/w-276/h-276/u/100747/465829/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d.png",{"page":548,"type":17,"urlType":17,"isTargetBlank":42},{"linkType":17},{"lczText":550,"maxChars":23,"isEnabled":19},{"lczKey":551},"cmcaao8vi01v3pymswsrduwppp723",{"page":553,"type":12,"style":554,"lczText":555,"urlType":12,"isEnabled":42,"labelType":17,"contactType":53,"externalLink":541,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":556,"lczValue":557},"lcz_clfqsldof5sdv014zuue3os5m","\u003Cp class=\"kmb-rich-text-paragraph\">Company name 2\u003C/p>",{"key":559,"image":560,"button":568},5852731939311,{"key":561,"type":17,"imageUrl":562,"imageLink":563,"isEnabled":19,"description":565},16631522874371,"/img/x-733/y-53/w-237/h-237/u/100747/465829/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d.png",{"page":564,"type":17,"urlType":17,"isTargetBlank":42},{"linkType":17},{"lczText":566,"maxChars":23,"isEnabled":19},{"lczKey":567},"cmcaao8vi01v8apayxvqbc6rerz7t",{"page":569,"type":12,"style":570,"lczText":571,"urlType":12,"isEnabled":42,"labelType":17,"contactType":53,"externalLink":541,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":572,"lczValue":573},"lcz_clfqsldof5sdx014zwv1emknr","\u003Cp class=\"kmb-rich-text-paragraph\">Company name 3\u003C/p>",{"key":575,"image":576,"button":584},6339201463891,{"key":577,"type":17,"imageUrl":578,"imageLink":579,"isEnabled":19,"description":581},12826878600351,"/img/x-1060/y-33/w-284/h-284/u/100747/465829/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d.png",{"page":580,"type":17,"urlType":17,"isTargetBlank":42},{"linkType":17},{"lczText":582,"maxChars":23,"isEnabled":19},{"lczKey":583},"cmcaao8vi01vdun7vc80b7a6c9nnh",{"page":585,"type":12,"style":586,"lczText":587,"urlType":12,"isEnabled":42,"labelType":17,"contactType":53,"externalLink":541,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":588,"lczValue":589},"lcz_clfqsldof5sdz014z141aeigp","\u003Cp class=\"kmb-rich-text-paragraph\">Company name 4\u003C/p>",{"key":591,"image":592,"button":600},15754580778581,{"key":593,"type":17,"imageUrl":594,"imageLink":595,"isEnabled":19,"description":597},13940876049501,"/img/x-1429/y-52/w-232/h-232/u/100747/465829/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d.png",{"page":596,"type":17,"urlType":17,"isTargetBlank":42},{"linkType":17},{"lczText":598,"maxChars":23,"isEnabled":19},{"lczKey":599},"cmcaao8vi01vibt41wtnst5nbsj0s",{"page":601,"type":12,"style":602,"lczText":603,"urlType":12,"isEnabled":42,"labelType":17,"contactType":53,"externalLink":541,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":604,"lczValue":605},"lcz_clfqsldof5se1014zd638h3ef","\u003Cp class=\"kmb-rich-text-paragraph\">Company name 5\u003C/p>",{"key":607,"image":608,"button":616},6123174565881,{"key":609,"type":17,"imageUrl":610,"imageLink":611,"isEnabled":19,"description":613},14927580723541,"/img/x-2112/y-52/w-233/h-233/u/100747/465829/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d.png",{"page":612,"type":17,"urlType":17,"isTargetBlank":42},{"linkType":17},{"lczText":614,"maxChars":23,"isEnabled":19},{"lczKey":615},"cmcaao8vi01vnsswjfru2dbww6t7p",{"page":617,"type":12,"style":618,"lczText":619,"urlType":12,"isEnabled":42,"labelType":17,"contactType":53,"externalLink":541,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":620,"lczValue":621},"lcz_clfqsldof5se3014zxrieptau","\u003Cp class=\"kmb-rich-text-paragraph\">Company name 6\u003C/p>",{"key":623,"image":624,"button":632},12693603795131,{"key":625,"type":17,"imageUrl":626,"imageLink":627,"isEnabled":19,"description":629},4201088423961,"/img/x-736/y-428/w-244/h-244/u/100747/465829/Screenshot_2025-07-02_at_11.36.39_AM_a9d5d.png",{"page":628,"type":17,"urlType":17,"isTargetBlank":42},{"linkType":17},{"lczText":630,"maxChars":23,"isEnabled":19},{"lczKey":631},"cmcaao8vi01vs1ftyuspr9ntxl7sg",{"page":633,"type":12,"style":634,"lczText":635,"urlType":12,"isEnabled":42,"labelType":17,"contactType":53,"externalLink":541,"isEnabledIcon":42,"isTargetBlank":42,"defaultLinkingPageType":53},{"linkType":17},{},{"lczKey":556,"lczValue":557},{"tag":25,"lczText":637,"maxChars":29,"isEnabled":19},{"lczKey":638,"lczValue":639},"lcz_clfqsldof5sdp014zsz6yifh8","Our clients","LogosSettingsT1",{"lczText":642,"maxChars":23,"isEnabled":19,"isTextAnimationEnabled":42},{"lczKey":643,"lczValue":644},"lcz_clfqsldof5se5014z7ty5s5ol","\u003Cp class=\"kmb-live-tag-label kmb-rich-text-paragraph\" dir=\"\" style=\"\">\u003Cspan style=\"font-size: 16px; font-family: var(--primaryFont)\" data-text-size=\"16px\" class=\"kmb-rich-text\" data-text-family=\"var(--primaryFont)\">Our clients section is dedicated to showcasing the amazing projects that our customers have been able to create with our building materials. From small-scale renovations to grand scale constructions, this page showcases the unique applications of our products and celebrates the success stories of our customers. With an ever growing selection of projects, our clients section will provide inspiration for your next project!\u003C/span>\u003C/p>",{"navType":12,"navColor":646,"isAutoPlay":42,"controlType":17,"animationType":17,"autoPlaySpeed":647,"navBackground":648,"indicatorsType":17,"indicatorsColor":646,"isInfiniteScroll":19,"indicatorsBackground":648,"isFilledArrowControl":42},"#F4EEEA",3000,"#213F99","LogosSettings","LogosSettingsT1V1",{"button":652},{"isEnabled":42},465829,{"isIndex":19},["Reactive",656],{"$snuxt-delay-hydration-mode":657,"$si18n:cached-locale-configs":658,"$si18n:resolved-locale":192,"$suseFetch-page-465829-1":688},"manual",{"en-us":659,"es-es":661,"uk-ua":664,"pt-pt":666,"pt-br":668,"he-il":670,"zh-hant":672,"zh-hans":674,"ja-jp":676,"ko-kr":678,"de-de":680,"it-it":682,"fr-fr":684,"pl-pl":686},{"fallbacks":660,"cacheable":19},[],{"fallbacks":662,"cacheable":19},[663],"en-us",{"fallbacks":665,"cacheable":19},[663],{"fallbacks":667,"cacheable":19},[663],{"fallbacks":669,"cacheable":19},[663],{"fallbacks":671,"cacheable":19},[663],{"fallbacks":673,"cacheable":19},[663],{"fallbacks":675,"cacheable":19},[663],{"fallbacks":677,"cacheable":19},[663],{"fallbacks":679,"cacheable":19},[663],{"fallbacks":681,"cacheable":19},[663],{"fallbacks":683,"cacheable":19},[663],{"fallbacks":685,"cacheable":19},[663],{"fallbacks":687,"cacheable":19},[663],{"data":4},["Set"],["ShallowReactive",691],{"page-465829-1":-1},"/",["Reactive",694],{"main":695,"site":707,"page":1239,"store":1241},{"env":696,"userAgent":700,"userGeo":701,"rtl":42,"isMobile":42},{"BASE_URL":697,"API_URL":698,"DOMAIN":699},"https://mossanomarmo.com","https://mossanomarmo.com/api/","mossanomarmo.com","Mozilla/5.0 (compatible; SiteArchiver/1.0)",{"ip":702,"countryCode":703,"regionCode":704,"city":705,"postal":706},"35.229.63.205","US","SC","North Charleston","29415",{"siteId":653,"site":708},{"id":653,"title":709,"publishStatus":17,"userAuthId":710,"layoutSettings":711,"subscriptionPlan":12,"homePageSettings":738,"layoutType":17,"menuType":17,"alignMenuType":17,"menuItems":739,"headerSettings":869,"headerLogo":920,"footerSettings":925,"footerMenuItems":1017,"footerLogo":1018,"footerCopyright":501,"styles":1020,"fonts":1061,"isEnabledPageAnimation":19,"widgetTypingAnimation":63,"animationType":12,"linkButtonLabelType":12,"favicon":1070,"imageFilterSetting":1071,"domain":699,"enabledApps":1072,"storeAppSettings":1078,"bookingAppSettings":1217,"blogAppSettings":1218,"marketingIntegrationSettings":1219,"paymentCountryCode":1234,"paymentCurrencyCode":1235,"isCatalogModeOnly":19,"isIndex":19,"isDeleted":42,"defaultLanguage":17,"defaultLanguageCode":663,"widgetSliderSettings":1236,"settings":1237},"Massano Marmo",100747,{"scrollUpSettings":712,"cookieBannerSettings":713},{"isEnabled":42,"shapeType":17,"viewType":17},{"isEnabled":42,"acceptButton":714,"rejectButton":719,"customizeButton":724,"savePreferencesButton":729,"description":734,"variationType":17,"transitionAnimationType":17,"modalTransitionAnimationType":17},{"lczText":715,"type":17,"labelType":17,"urlType":17,"contactType":17,"elementType":12,"popUp":63,"isTargetBlank":42,"isClosePopup":42,"isEnabled":19,"isEnabledIcon":42,"style":718},{"lczKey":716,"lczValue":717},"lcz_cmcaao1t83hyus94ytv09jjbg","Accept all",{},{"lczText":720,"type":17,"labelType":17,"urlType":17,"contactType":17,"elementType":53,"popUp":63,"isTargetBlank":42,"isClosePopup":42,"isEnabled":19,"isEnabledIcon":42,"style":723},{"lczKey":721,"lczValue":722},"lcz_cmcaao1t83hyvs94yk0rrmob1","Reject all",{},{"lczText":725,"type":17,"labelType":17,"urlType":17,"contactType":17,"elementType":53,"popUp":63,"isTargetBlank":42,"isClosePopup":42,"isEnabled":19,"isEnabledIcon":42,"style":728},{"lczKey":726,"lczValue":727},"lcz_cmcaao1t83hyws94ydeaqgl06","Customize",{},{"lczText":730,"type":17,"labelType":17,"urlType":17,"contactType":17,"elementType":12,"popUp":63,"isTargetBlank":42,"isClosePopup":42,"isEnabled":19,"isEnabledIcon":42,"style":733},{"lczKey":731,"lczValue":732},"lcz_cmcaao1t83hyxs94y8www67to","Save Preferences",{},{"lczText":735,"isEnabled":19,"maxChars":23,"isTextAnimationEnabled":42},{"lczKey":736,"lczValue":737},"lcz_cmcaao1t83hyts94y7tjflr7y","We use cookies to ensure you get the best experience on our website. You can find out more about which cookies in \u003Ca href=\"/cookies-policy\">Cookies policy\u003C/a>",{"pageTemplateType":17},[740,744,752,817,824,860],{"key":741,"name":742,"pageId":5,"pageSlug":7,"linkType":17,"linkPageType":17,"pageType":17,"isEnabled":19,"isTargetBlank":42,"isMore":42,"children":743},5926542529004816,{"lczKey":6,"lczValue":6},[],{"key":745,"name":746,"pageId":749,"pageSlug":750,"linkType":17,"linkPageType":17,"pageType":53,"isEnabled":19,"isTargetBlank":42,"isMore":42,"children":751},6309310423674899,{"lczKey":747,"lczValue":748},"AboutUs","About Us",2621288,"about-us",[],{"key":753,"name":754,"pageId":757,"pageSlug":758,"linkType":17,"linkPageType":12,"pageType":759,"isEnabled":42,"isTargetBlank":42,"isMore":42,"children":760},7969505196125155,{"lczKey":755,"lczValue":756},"cmcaaodw402mcc5cghfmf1384kwbg","Natural",257693,"collection",12,[761,769,777,785,793,801,809],{"key":762,"name":763,"pageId":766,"pageSlug":767,"linkType":17,"linkPageType":12,"pageType":759,"isEnabled":19,"isTargetBlank":42,"isMore":42,"children":768},8709369017010005,{"lczKey":764,"lczValue":765},"cmdprlm8f003p4pno5xm3rrbg45k2","White",260511,"white",[],{"key":770,"name":771,"pageId":774,"pageSlug":775,"linkType":17,"linkPageType":12,"pageType":759,"isEnabled":19,"isTargetBlank":42,"isMore":42,"children":776},1267462757110447,{"lczKey":772,"lczValue":773},"cmdprvjya004wsyrqsk9wlw6rucmz","Beige",260513,"beige",[],{"key":778,"name":779,"pageId":782,"pageSlug":783,"linkType":17,"linkPageType":12,"pageType":759,"isEnabled":19,"isTargetBlank":42,"isMore":42,"children":784},6532331428370768,{"lczKey":780,"lczValue":781},"cmdps4i590063pkjbdis9f55oh8zq","Black",260514,"black",[],{"key":786,"name":787,"pageId":790,"pageSlug":791,"linkType":17,"linkPageType":12,"pageType":759,"isEnabled":19,"isTargetBlank":42,"isMore":42,"children":792},7140036459945080,{"lczKey":788,"lczValue":789},"cmdpttl7h007a7f3lng3fydxby38u","Red",260519,"red",[],{"key":794,"name":795,"pageId":798,"pageSlug":799,"linkType":17,"linkPageType":12,"pageType":759,"isEnabled":19,"isTargetBlank":42,"isMore":42,"children":800},2846419709708945,{"lczKey":796,"lczValue":797},"cmdpu20t4008hviovs0yzua4t2v4q","Grey",260520,"grey",[],{"key":802,"name":803,"pageId":806,"pageSlug":807,"linkType":17,"linkPageType":12,"pageType":759,"isEnabled":19,"isTargetBlank":42,"isMore":42,"children":808},2350998682453321,{"lczKey":804,"lczValue":805},"cmdpu4uoq009onbkzbs72jue8ccb6","Ocean",260522,"ocean",[],{"key":810,"name":811,"pageId":814,"pageSlug":815,"linkType":17,"linkPageType":12,"pageType":759,"isEnabled":19,"isTargetBlank":42,"isMore":42,"children":816},3712811431084940,{"lczKey":812,"lczValue":813},"cmdpu7q2u00avzlaigw2m1hk9zcgf","Onyx",260523,"onyx",[],{"key":818,"name":819,"externalUrl":822,"linkType":12,"linkPageType":17,"pageType":63,"isEnabled":19,"isTargetBlank":19,"isMore":42,"children":823},1245241851598489,{"lczKey":820,"lczValue":821},"cmcliu7em018sfqaaxnueqf3fywhu","Projects","https://online.flippingbook.com/view/696103094/4/",[],{"key":825,"name":826,"pageId":829,"pageSlug":830,"linkType":17,"linkPageType":17,"pageType":831,"isEnabled":42,"isTargetBlank":42,"isMore":42,"children":832},3748324130690078,{"lczKey":827,"lczValue":828},"cmdfvdvoc001ouxvpmp5a0b3yj7dh","Tiles",2632434,"tiles",26,[833,840,846,853],{"key":834,"name":835,"pageId":829,"pageSlug":830,"linkType":53,"linkPageType":17,"pageType":831,"isEnabled":19,"isTargetBlank":42,"isMore":42,"anchorTarget":838,"children":839},5878859130949433,{"lczKey":836,"lczValue":837},"cmdfvgbtb001ssejbzdr3r9szy2hi","High Gloss","MenuSettingsT2V1_6828863958721",[],{"key":841,"name":842,"pageId":829,"pageSlug":830,"linkType":17,"linkPageType":17,"pageType":831,"isEnabled":19,"isTargetBlank":42,"isMore":42,"children":845},4976785126956502,{"lczKey":843,"lczValue":844},"cmdfwf81f003t5rxy6pirzm5k8opl","ORRA",[],{"key":847,"name":848,"pageId":851,"linkType":17,"linkPageType":63,"pageType":63,"isEnabled":19,"isTargetBlank":42,"isMore":42,"children":852},6730950255530749,{"lczKey":849,"lczValue":850},"cmdfwiz1p00f86ys14kxn3yblb3u5","Reflecto",2658703,[],{"key":854,"name":855,"pageId":858,"linkType":17,"linkPageType":63,"pageType":63,"isEnabled":19,"isTargetBlank":42,"isMore":42,"children":859},7546692455896671,{"lczKey":856,"lczValue":857},"cmdfwkg1s00gio9ap6u0ug7peomb4","Rockerz",2658712,[],{"key":861,"name":862,"pageId":865,"pageSlug":866,"linkType":17,"linkPageType":17,"pageType":867,"isEnabled":19,"isTargetBlank":42,"isMore":42,"children":868},2381361393231426,{"lczKey":863,"lczValue":864},"cmf3urna7005iwpyz3a8fqtsfj90o","Clients",2621289,"clients",8,[],{"enabledSettings":870,"shoppingCartType":17,"structureType":17,"menuAlignType":17,"menuAnimationType":17,"widgetContainerType":53,"phones":878,"emails":887,"socialNetworks":895,"locations":896,"search":905,"contactsOrder":906,"button":908,"isSticky":42,"scroll":915,"view":916,"shadow":918,"stroke":919},{"1":871,"2":872,"3":873,"4":874,"5":875,"6":876,"7":877},{"displayLabel":19,"isEnabled":19},{"displayLabel":19,"isEnabled":19},{"displayLabel":19,"isEnabled":19},{"displayLabel":19,"isEnabled":42},{"displayLabel":19,"isEnabled":19},{"displayLabel":19,"isEnabled":19},{"displayLabel":19,"isEnabled":19},[879],{"isLabelEnabled":42,"label":880,"description":882,"number":885,"value":885,"communicationId":886},{"lczKey":881},"lcz_cmcaao1s73hwis94yxim3sq22",{"lczKey":883,"lczValue":884},"lcz_cmcaao1s73hwks94yojza5gj3","Mossano Marmo","+91 961-917-6132",393626,[888],{"isLabelEnabled":42,"label":889,"description":891,"address":893,"value":893,"communicationId":894},{"lczKey":890},"lcz_cmcaao1t83hyrs94yp66fid99",{"lczKey":892},"lcz_cmcaao1t83hyss94ygm3za790","info@mossanogroup.com",393624,[],[897],{"address":898,"isLabelEnabled":19,"label":899,"latLng":901,"value":898,"communicationId":904},"Mumbai, Maharashtra, India",{"lczKey":900},"lcz_cmn8gvvxduwfpsn4z1xw19y1x",{"lat":902,"lng":903},49.834005,24.025994,357742,{},[53,12,907],5,{"lczText":909,"type":17,"labelType":17,"urlType":12,"contactType":17,"elementType":12,"page":912,"defaultLinkingPageType":17,"popUp":63,"isTargetBlank":42,"isClosePopup":42,"isEnabled":19,"isEnabledIcon":42,"style":913},{"lczKey":910,"lczValue":911},"lcz_2f770b7e-9148-494e-bd85-7c983fe4cd1f","Contact us",{"id":63,"linkType":17},{"backgroundColor":914},"#193660ff",{"isSticky":42,"isEnabledAnimation":19},{"isOverlap":42,"isStretch":42,"cornerRadius":63,"paddingTop":917,"paddingBottom":917},14,{"isEnabled":42,"opacity":63,"depth":63,"softness":63,"angle":63},{"isEnabled":42,"thickness":63,"positionType":17},{"type":17,"shapeType":12,"sizeType":53,"image":921,"name":924},{"key":922,"type":17,"isEnabled":19,"imageUrl":923},8081670930741,"/img/x-0/y-0/w-786/h-312/u/100747/465829/Screenshot_2025-07-02_at_11.06.38_AM_24971.png","Logo",{"structureType":12,"enabledSettings":926,"contacts":962,"socialNetworks":973,"showUsernameInFooterSocialNetworks":42,"newsletter":982,"policies":1002,"workingTime":1003,"backroundImage":1015,"widgetContainerType":63},{"1":927,"2":931,"3":935,"4":939,"5":943,"6":947,"7":951,"8":954,"9":958},{"labelOverride":928,"isEnabled":19},{"lczKey":929,"lczValue":930},"lcz_c6324cb8-f006-4c66-a26d-c21d8fee59e9","Contact Info",{"labelOverride":932,"isEnabled":19},{"lczKey":933,"lczValue":934},"lcz_e23f0baa-a898-4508-bea3-aac334259014","Social Networks",{"labelOverride":936,"isEnabled":19},{"lczKey":937,"lczValue":938},"lcz_c84cf3ee-c24a-4e35-b445-43deadeb32c3","Newsletter",{"labelOverride":940,"isEnabled":19},{"lczKey":941,"lczValue":942},"lcz_803b516c-e306-4024-a859-19cf1b781a43","Policies",{"labelOverride":944,"isEnabled":19},{"lczKey":945,"lczValue":946},"lcz_196b0f02-6f6f-4920-a488-5942e180bb34","Links",{"labelOverride":948,"isEnabled":19},{"lczKey":949,"lczValue":950},"lcz_7e06b466-77eb-4762-99b9-45f3d93a2d03","Opening hours",{"labelOverride":952,"isEnabled":19},{"lczKey":953,"lczValue":924},"lcz_810a8c7c-5db7-43bd-9462-6ea424220bf7",{"labelOverride":955,"isEnabled":19},{"lczKey":956,"lczValue":957},"lcz_9d144fc0-cbfe-48b3-8eef-2bcea764591f","Copyright",{"labelOverride":959,"isEnabled":19},{"lczKey":960,"lczValue":961},"lcz_6626d695-742f-4dc1-bd4f-b830bcdb5db7","Background Image",[963,967,971],{"key":964,"type":965,"value":966,"isHiddenIcon":42},2780074836666122,4,"email@email.com",{"key":968,"type":53,"communicationId":969,"value":970,"isHiddenIcon":42},7109840685526878,357741,"7900192533",{"key":972,"type":12,"communicationId":904,"value":898,"isHiddenIcon":42},8829574321660885,{"1":974,"2":976,"3":978,"4":980},{"value":975},"https://facebook.com",{"value":977},"https://instagram.com",{"value":979},"https://x.com",{"value":981},"https://youtube.com",{"mailingListId":983,"title":984,"button":986,"confirmation":991},463687,{"lczKey":985,"lczValue":938},"lcz_79b511a9-bae1-4c76-a89e-1863ffb9094f",{"lczText":987,"type":17,"labelType":17,"urlType":17,"contactType":17,"elementType":63,"popUp":63,"isTargetBlank":42,"isClosePopup":42,"isEnabled":19,"isEnabledIcon":42,"style":990},{"lczKey":988,"lczValue":989},"lcz_096a6b3c-cbd0-4db7-ac30-55047c031e0b","Subscribe now",{},{"title":992,"description":995,"image":998,"style":1000,"visibleElements":1001},{"lczKey":993,"lczValue":994},"lcz_f6244050-4216-11f0-aaa7-e16b517bd724","Thank you for your subscription",{"lczKey":996,"lczValue":997},"lcz_15271810-4217-11f0-97ec-2b858390ffc5","You have been subscribed",{"type":17,"imageUrl":999},"popup-img-pack/0/popup-subscribe-default-img.png",{},{"isEnabledTitle":19,"isEnabledDescription":19,"isEnabledImage":19},[],{"isAlwaysActive":42,"isMergedSchedule":19,"mon":1004,"tue":1009,"wed":1010,"thu":1011,"fri":1012,"sat":1013,"sun":1014},{"startHour":61,"startMinute":63,"startTimeFormat":1005,"endHour":1006,"endMinute":1007,"endTimeFormat":1008,"isOpened":19},"am",7,30,"pm",{"startHour":61,"startMinute":63,"startTimeFormat":1005,"endHour":1006,"endMinute":1007,"endTimeFormat":1008,"isOpened":19},{"startHour":61,"startMinute":63,"startTimeFormat":1005,"endHour":1006,"endMinute":1007,"endTimeFormat":1008,"isOpened":19},{"startHour":61,"startMinute":63,"startTimeFormat":1005,"endHour":1006,"endMinute":1007,"endTimeFormat":1008,"isOpened":19},{"startHour":61,"startMinute":63,"startTimeFormat":1005,"endHour":1006,"endMinute":1007,"endTimeFormat":1008,"isOpened":19},{"startHour":61,"startMinute":63,"startTimeFormat":1005,"endHour":1006,"endMinute":1007,"endTimeFormat":1008,"isOpened":19},{"startHour":61,"startMinute":63,"startTimeFormat":1005,"endHour":1006,"endMinute":1007,"endTimeFormat":1008,"isOpened":19},{"type":17,"isEnabled":19,"imageUrl":1016},"/img-pack/1/default-footer-bg.png",[],{"type":17,"shapeType":12,"sizeType":53,"image":1019,"name":924},{"key":922,"type":17,"isEnabled":19,"imageUrl":923},{"bodyBg":348,"bodyColor":341,"bodyFontFamily":1021,"bodyFontSize":1022,"bodyFontWeight":1023,"bodyFontStyle":1024,"bodyLineHeight":1025,"bodyTextTransform":1026,"bodyTextLetterSpacing":1026,"primaryFont":1027,"secondaryFont":1021,"pageContainer":1028,"primaryColor":348,"secondaryColor":342,"accentColor":341,"mutedColor":1029,"fifthColor":343,"sixthColor":1030,"seventhColor":343,"whiteColor":1029,"blackColor":343,"transparentColor":1031,"primaryBorder":1032,"secondaryBorder":1033,"accentBorder":1034,"borderRadius":1035,"headerBg":346,"headerColor":1036,"headerHoverColor":914,"headerActiveColor":914,"headerFontFamily":1037,"headerFontSize":1038,"headerFontWeight":1039,"headerFontStyle":1024,"headerLineHeight":1025,"headerTextTransform":1026,"headerStickyBg":348,"headerStickyColor":343,"headerStickyOpacityPercentage":1035,"headerStickyBlur":1035,"backToTopColor":348,"backToTopBg":341,"backToTopBorderColor":341,"footerBg":346,"footerColor":341,"footerFontFamily":1037,"footerFontSize":1038,"footerFontWeight":1039,"footerFontStyle":1024,"footerLineHeight":1025,"footerTextTransform":1026,"headlineH1Color":341,"headlineH1FontFamily":1027,"headlineH1FontSize":1040,"headlineH1FontWeight":1041,"headlineH1FontStyle":1024,"headlineH1LineHeight":1042,"headlineH1TextTransform":1043,"headlineH1TextDecoration":1043,"headlineH1LineVisible":1044,"headlineH1LineBg":343,"headlineH2Color":341,"headlineH2FontFamily":1027,"headlineH2FontSize":1045,"headlineH2FontWeight":1041,"headlineH2FontStyle":1024,"headlineH2LineHeight":1042,"headlineH2TextTransform":1026,"headlineH2TextDecoration":1026,"subTitleH3Color":342,"subTitleH3FontFamily":1021,"subTitleH3FontSize":1046,"subTitleH3FontWeight":1039,"subTitleH3FontStyle":1024,"subTitleH3LineHeight":1025,"subTitleH3TextTransform":1026,"subTitleH3TextDecoration":1026,"subTitleH4Color":341,"subTitleH4FontFamily":1021,"subTitleH4FontSize":1047,"subTitleH4FontWeight":1041,"subTitleH4FontStyle":1024,"subTitleH4LineHeight":1025,"subTitleH4TextTransform":1026,"subTitleH4TextDecoration":1026,"bodyText1Color":343,"bodyText1FontFamily":1021,"bodyText1FontSize":1022,"bodyText1FontWeight":1039,"bodyText1FontStyle":1024,"bodyText1LineHeight":1048,"bodyText1TextTransform":1026,"bodyText1TextDecoration":1026,"bodyText2Color":343,"bodyText2FontFamily":1021,"bodyText2FontSize":1022,"bodyText2FontWeight":1023,"bodyText2FontStyle":1024,"bodyText2LineHeight":1049,"bodyText2TextTransform":1026,"bodyText2TextDecoration":1026,"bodyText3Color":341,"bodyText3FontFamily":1021,"bodyText3FontSize":1038,"bodyText3FontWeight":1039,"bodyText3FontStyle":1024,"bodyText3LineHeight":1049,"bodyText3TextTransform":1026,"bodyText3TextDecoration":1026,"overline1Color":343,"overline1FontFamily":1021,"overline1FontSize":1038,"overline1FontWeight":1041,"overline1FontStyle":1024,"overline1LineHeight":1042,"overline1TextTransform":1026,"overline1TextDecoration":1026,"overline2Color":343,"overline2FontFamily":1021,"overline2FontSize":1050,"overline2FontWeight":1039,"overline2FontStyle":1024,"overline2LineHeight":1042,"overline2TextTransform":1026,"overline2TextDecoration":1026,"caption1Color":342,"caption1FontFamily":1021,"caption1FontSize":1022,"caption1FontWeight":1041,"caption1FontStyle":1024,"caption1LineHeight":1025,"caption1TextTransform":1026,"caption1TextDecoration":1026,"caption2Color":343,"caption2FontFamily":1021,"caption2FontSize":1022,"caption2FontWeight":1039,"caption2FontStyle":1024,"caption2LineHeight":1025,"caption2TextTransform":1026,"caption2TextDecoration":1051,"caption3Color":343,"caption3FontFamily":1021,"caption3FontSize":1052,"caption3FontWeight":1039,"caption3FontStyle":1024,"caption3LineHeight":1025,"caption3TextTransform":1026,"caption3TextDecoration":1026,"fieldLabelColor":342,"fieldLabelFontFamily":1021,"fieldLabelFontSize":1038,"fieldLabelFontWeight":1041,"fieldLabelFontStyle":1024,"fieldLabelLineHeight":1025,"fieldLabelTextTransform":1026,"fieldLabelTextDecoration":1026,"inputFieldColor":341,"inputFieldBg":348,"inputFieldBorderColor":343,"inputFieldFocusBorderColor":1030,"inputFieldFontFamily":1021,"inputFieldFontSize":1038,"inputFieldFontWeight":1039,"inputFieldFontStyle":1024,"inputFieldLineHeight":1025,"inputFieldTextTransform":1026,"inputFieldTextDecoration":1026,"btnFontFamily":1021,"btnFontSize":1038,"btnFontWeight":1041,"btnFontStyle":1024,"btnTextTransform":1053,"btnTextDecoration":1026,"btnBg":341,"btnHoverBg":1031,"btnColor":348,"btnHoverColor":341,"btnBorderColor":341,"btnHoverBorderColor":341,"btnBorderRadius":1054,"btnBorderWidth":1055,"btnBorderStyle":1056,"btnPrimaryBg":341,"btnPrimaryHoverBg":1031,"btnPrimaryColor":348,"btnPrimaryHoverColor":341,"btnPrimaryBorderColor":341,"btnPrimaryHoverBorderColor":341,"btnPrimaryDisabledBg":348,"btnPrimaryDisabledColor":342,"btnSecondaryBg":1031,"btnSecondaryHoverBg":341,"btnSecondaryColor":341,"btnSecondaryHoverColor":348,"btnSecondaryBorderColor":341,"btnSecondaryHoverBorderColor":341,"btnLinkColor":341,"btnLinkHoverColor":343,"btnLinkTextDecoration":1057,"btnLinkLabelIcon":1058,"imageBorderRadius":1059,"gridItemBorderRadius":1059,"accordionBg":348,"accordionColor":343,"accordionBorderColor":342,"accordionHeadBg":348,"accordionHeadColor":342,"miniBannerBg":1030,"miniBannerBorderColor":341,"cardsBg":348,"cardsBorderColor":341,"tabBg":342,"tabColor":1029,"tabHoverBg":342,"tabHoverColor":341,"tabActiveBg":341,"tabActiveColor":1029,"tabFontFamily":1021,"tabFontSize":1038,"tabFontWeight":1039,"tabActiveFontWeight":1039,"tabFontStyle":1024,"tabTextTransform":1026,"tabTextDecoration":1026,"overlayBg":1060,"overlayColor":343,"imageBackdropFilter":1059,"sliderNavColor":1029,"sliderNavBg":341,"sliderIndicatorsBg":341,"sliderIndicatorsColor":342,"widgetTintBackgroundColor":513,"storeBodyBg":1029,"storeBodyColor":343,"storeBtnPrimaryBg":341,"storeBtnPrimaryHoverBg":1031,"storeBtnPrimaryColor":1029,"storeBtnPrimaryHoverColor":341,"storeBtnPrimaryBorderColor":341,"storeBtnPrimaryHoverBorderColor":341,"storeBtnPrimaryDisabledBg":348,"storeBtnPrimaryDisabledColor":342,"storeBtnSecondaryBg":1031,"storeBtnSecondaryHoverBg":341,"storeBtnSecondaryColor":343,"storeBtnSecondaryHoverColor":1029,"storeBtnSecondaryBorderColor":343,"storeBtnSecondaryHoverBorderColor":341,"storeBtnSecondaryDisabledBg":348,"storeBtnSecondaryDisabledColor":342,"blogBodyBg":1029,"blogBodyColor":343,"blogBtnPrimaryBg":341,"blogBtnPrimaryHoverBg":1031,"blogBtnPrimaryColor":348,"blogBtnPrimaryHoverColor":341,"blogBtnPrimaryBorderColor":341,"blogBtnPrimaryHoverBorderColor":341,"blogBtnPrimaryDisabledBg":348,"blogBtnPrimaryDisabledColor":342,"blogBtnSecondaryBg":1031,"blogBtnSecondaryHoverBg":341,"blogBtnSecondaryColor":341,"blogBtnSecondaryHoverColor":348,"blogBtnSecondaryBorderColor":341,"blogBtnSecondaryHoverBorderColor":341,"blogBtnSecondaryDisabledBg":348,"blogBtnSecondaryDisabledColor":342,"headerBorderRadius":1059,"headerPaddingTop":1050,"headerPaddingBottom":1050,"headerShadowX":1059,"headerShadowY":1059,"headerShadowBlur":1059,"headerShadowColor":1031,"headerBorderTop":1059,"headerBorderBottom":1059,"headerBorderLeft":1059,"headerBorderRight":1059,"headerBorderColor":1031,"additionalFonts":-1,"headerOverlapBg":-1,"headerIconsColor":-1,"headerSocialColor":-1,"headerDividerColor":-1,"btnPadding":-1,"tableRowBg":348,"tableOddRowBg":346,"tableRowStrokeBg":-1,"tableColor":-1,"sliderLeftNavIcon":-1,"sliderRightNavIcon":-1,"sliderBottomLeftNavIcon":-1,"sliderBottomRightNavIcon":-1},"'Spline Sans', sans-serif","18px","300","normal","1.2","inherit","'Noto Serif Display', serif","1150px","#FFFFFF","#E5E9F3","transparent","1px solid #ffe0cc","1px solid #B8918D","1px solid #b8928d","0","#e2d8d0ff","'Manrope', sans-serif","16px","400","50px","600","1.3","none","block","40px","24px","20px","1.4","1.6","14px","line-through","12px","uppercase","30px","1px","solid","underline","\"e91f\"","0px","rgba(255,224,204, 0.7)",[1062,1066],{"name":1063,"family":1064,"url":1065},"Noto Serif Display","'Noto Serif Display', serif;","https://fonts.googleapis.com/css2?family=Noto+Serif+Display:wght@100;200;300;400;500;600;700;800;900&display=swap",{"name":1067,"family":1068,"url":1069},"Spline Sans","'Spline Sans', sans-serif;","https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;500;600;700&display=swap","/img/x-7/y-2/w-926/h-926/u/100747/465829/Screenshot_2025-07-23_at_2.00.58_PM_418f6.png",{"isEnabledLightTones":19,"opacityPercentage":350,"blur":965,"isEnabledBlur":42,"isUserChange":42,"type":17},{"1":1073,"2":1074,"4":1075,"5":1076,"8":1077},{"isEnabled":19},{"isEnabled":42},{"isEnabled":42},{"isEnabled":42},{"isEnabled":42},{"shoppingPageSettings":1079,"checkoutPageSettings":1140,"purchaseConfirmationPageSettings":1200,"invoiceSettings":1214,"currencySettings":1215,"isFinishedWizard":19,"useCustomTaxRate":42},{"isFinishedCreate":42,"generealSettings":1080,"cardTotalSettings":1089,"shippingEstimatesSettings":1123,"recommendedProductSettings":1133},{"elementShowSettings":1081,"title":1085},{"1":1082,"2":1083,"3":1084},{"displayLabel":42,"isEnabled":19},{"displayLabel":42,"isEnabled":19},{"displayLabel":42,"isEnabled":42},{"lczText":1086,"isEnabled":19,"maxChars":350},{"lczKey":1087,"lczValue":1088},"lcz_c28fa5b3-d07f-4e0c-b0cf-633bf98d1f9f","Shopping cart",{"elementShowSettings":1090,"couponLabel":1094,"proceedToCheckout":1098,"continueShopping":1103,"applyCouponButton":1109,"garantedSaveCheckout":1114},{"1":1091,"2":1092,"3":1093},{"displayLabel":42,"isEnabled":19},{"displayLabel":42,"isEnabled":19},{"displayLabel":42,"isEnabled":19},{"lczText":1095,"isEnabled":19,"maxChars":23,"isTextAnimationEnabled":42},{"lczKey":1096,"lczValue":1097},"lcz_efb87bdd-f948-4e7a-b74f-19cff7640a50","Coupon",{"lczText":1099,"type":17,"labelType":17,"urlType":17,"contactType":17,"elementType":907,"popUp":63,"isTargetBlank":42,"isClosePopup":42,"isEnabled":19,"isEnabledIcon":42,"style":1102},{"lczKey":1100,"lczValue":1101},"lcz_9cd4023d-c9bb-4c4f-a09d-243300eadd86","Proceed to Checkout",{},{"lczText":1104,"type":17,"labelType":17,"urlType":17,"contactType":17,"elementType":1107,"popUp":63,"isTargetBlank":42,"isClosePopup":42,"isEnabled":19,"isEnabledIcon":42,"style":1108},{"lczKey":1105,"lczValue":1106},"lcz_f8880178-5bd9-4954-94ea-14d8d4e82d86","Continue Shopping",6,{},{"lczText":1110,"type":17,"labelType":17,"urlType":17,"contactType":17,"elementType":907,"popUp":63,"isTargetBlank":42,"isClosePopup":42,"isEnabled":19,"isEnabledIcon":42,"style":1113},{"lczKey":1111,"lczValue":1112},"lcz_37289ded-d174-4530-97a1-0ac517eff581","Apply Coupon",{},[1115,1117,1119,1121],{"type":17,"imageUrl":1116},"/product-img-pack/checkout/Visa.png",{"type":17,"imageUrl":1118},"/product-img-pack/checkout/Mastercard.png",{"type":17,"imageUrl":1120},"/product-img-pack/checkout/GooglePay.png",{"type":17,"imageUrl":1122},"/product-img-pack/checkout/ApplePay.png",{"title":1124,"button":1128},{"lczText":1125,"isEnabled":19,"maxChars":350},{"lczKey":1126,"lczValue":1127},"lcz_a1924340-fed6-4ade-90c3-1366293c9372","Shipping estimates",{"lczText":1129,"type":17,"labelType":17,"urlType":17,"contactType":17,"elementType":907,"popUp":63,"isTargetBlank":42,"isClosePopup":42,"isEnabled":19,"isEnabledIcon":42,"style":1132},{"lczKey":1130,"lczValue":1131},"lcz_536a4794-624b-4e67-864b-7e1775420bc7","Calculate Shipping",{},{"elementShowSettings":1134,"title":1136},{"1":1135},{"displayLabel":42,"isEnabled":19},{"lczText":1137,"isEnabled":19,"maxChars":350},{"lczKey":1138,"lczValue":1139},"lcz_cc5ab118-9424-4a3d-b9f3-9c93df14abb1","Frequently Bought Together",{"isFinishedCreate":42,"pageElementsShowSettings":1141,"shippingMethodSettings":1151,"garantedSaveCheckout":1156,"billingAddressFields":1161,"shippingAddressFields":1182,"customFields":1199},{"1":1142,"2":1143,"3":1144,"4":1145,"5":1146,"6":1147,"7":1148,"8":1149,"9":1150},{"isMandatory":42,"isEnabled":42},{"isMandatory":42,"isEnabled":19},{"isMandatory":42,"isEnabled":19},{"isMandatory":42,"isEnabled":42},{"isMandatory":42,"isEnabled":42},{"isMandatory":42,"isEnabled":19},{"isMandatory":42,"isEnabled":19},{"isMandatory":42,"isEnabled":42},{"isMandatory":42,"isEnabled":19},{"elementsShowSettings":1152,"addresses":1155},{"1":1153,"2":1154},{"displayLabel":19,"isEnabled":19},{"displayLabel":19,"isEnabled":19},[],[1157,1158,1159,1160],{"type":17,"imageUrl":1116},{"type":17,"imageUrl":1118},{"type":17,"imageUrl":1120},{"type":17,"imageUrl":1122},[1162,1167,1172,1177],{"type":17,"placeholder":1163,"isMandatory":19,"isEnabled":19},{"lczText":1164,"isEnabled":19,"maxChars":350},{"lczKey":1165,"lczValue":1166},"lcz_9baa631b-f612-46d3-a601-f4527f593b76","Country",{"type":12,"placeholder":1168,"isMandatory":19,"isEnabled":19},{"lczText":1169,"isEnabled":19,"maxChars":350},{"lczKey":1170,"lczValue":1171},"lcz_53bb41c9-649a-48cc-8f29-ff987f4d4bdb","City / Town",{"type":53,"placeholder":1173,"isMandatory":19,"isEnabled":19},{"lczText":1174,"isEnabled":19,"maxChars":350},{"lczKey":1175,"lczValue":1176},"lcz_81a7783d-70d6-4048-940e-1d7161763972","Zip code",{"type":965,"placeholder":1178,"isMandatory":19,"isEnabled":19},{"lczText":1179,"isEnabled":19,"maxChars":350},{"lczKey":1180,"lczValue":1181},"lcz_92407789-e0bb-47e3-9b98-a1a7e4d3b6dc","Address",[1183,1187,1191,1195],{"type":17,"placeholder":1184,"isMandatory":19,"isEnabled":19},{"lczText":1185,"isEnabled":19,"maxChars":350},{"lczKey":1186,"lczValue":1166},"lcz_1a85ee7a-4f46-4818-a3a2-ce9cac3530e2",{"type":12,"placeholder":1188,"isMandatory":19,"isEnabled":19},{"lczText":1189,"isEnabled":19,"maxChars":350},{"lczKey":1190,"lczValue":1171},"lcz_b9d9dce1-ce2f-4091-8b07-15c64f03ae87",{"type":53,"placeholder":1192,"isMandatory":19,"isEnabled":19},{"lczText":1193,"isEnabled":19,"maxChars":350},{"lczKey":1194,"lczValue":1176},"lcz_46491130-a8c8-4692-8329-eab98d03bee4",{"type":965,"placeholder":1196,"isMandatory":19,"isEnabled":19},{"lczText":1197,"isEnabled":19,"maxChars":350},{"lczKey":1198,"lczValue":1181},"lcz_dbbd6594-b3dd-4c17-ac5d-3b4785decc24",[],{"isFinishedCreate":42,"structureType":17,"pageSettings":1201,"contentTitle":1206,"contentDescription":1210},{"1":1202,"2":1203,"3":1204,"4":1205},{"displayLabel":42,"isEnabled":19},{"displayLabel":42,"isEnabled":19},{"displayLabel":42,"isEnabled":19},{"displayLabel":42,"isEnabled":19},{"lczText":1207,"isEnabled":19,"maxChars":350},{"lczKey":1208,"lczValue":1209},"lcz_14eb03ef-8242-4650-b042-2aed1014561e","THANK YOU FOR YOUR PURCHASE!",{"lczText":1211,"isEnabled":19,"maxChars":23,"isTextAnimationEnabled":42},{"lczKey":1212,"lczValue":1213},"lcz_da254708-7be5-49f0-b548-e700434ae67c","Thank you for visiting us and making your first purchase! We’re glad that you found what you were looking for. It is our goal that you are always happy with what you bought from us, so please let us know if your buying experience was anything short of excellent. We look forward to seeing you again. Have a great day!",{},{"multiCurrencies":1216},[],{"isFinishedWizard":42},{"isFinishedWizard":42},{"1":1220,"2":1221,"3":1222,"4":1223,"5":1224,"6":1225,"7":1226,"8":1227,"9":1228,"10":1229,"11":1232,"12":1233},{"isEnabled":42},{"isEnabled":42},{"isEnabled":42},{"isEnabled":42},{"isEnabled":42},{"isEnabled":42},{"isEnabled":42},{"isEnabled":42},{"isEnabled":42},{"isEnabled":42,"customScripts":1230},[1231],{"isEnabled":42,"positionType":17},{"isEnabled":42,"adSenseVerificationMethodType":17},{"isEnabled":42},"IN","INR",{"isAutoPlay":42,"isFilledArrowControl":42,"isInfiniteScroll":19,"isEnabledSlideAnimation":42,"autoPlaySpeed":647,"navType":12,"controlType":17,"indicatorsType":17,"animationType":17},{"timeZoneId":1238,"timeFormat":17},"UTC",{"page":1240},{"id":5,"slug":7,"name":6,"siteId":653,"pageType":17,"pageTemplateType":17},{"cart":1242,"cartParams":1245,"confirmationOrder":-1,"wishListProductsIds":1246},{"productList":1243,"bundleList":1244},[],[],{},[]]</script>
+    <script> (function () { const w = window; w._$delayHydration = (function () { if (!('requestIdleCallback' in w) || !('requestAnimationFrame' in w)) { return new Promise(resolve => resolve('not supported')) } function eventListeners() { const c = new AbortController; const p = new Promise(resolve => { const hydrateOnEvents = "mousemove,scroll,keydown,click,touchstart,wheel".split(","); function handler(e) { hydrateOnEvents.forEach(e => w.removeEventListener(e, handler)); requestAnimationFrame(() => resolve(e)) } hydrateOnEvents.forEach(e => { w.addEventListener(e, handler, { capture: true, once: true, passive: true, signal: c.signal }) }) }); return { c: () => c.abort(), p: p } } function idleListener() { let id; const p = new Promise(resolve => { const isMobile = w.innerWidth < 640; const timeout = isMobile ? Number.parseInt("5000") : Number.parseInt("4000"); const timeoutDelay = () => setTimeout(() => requestAnimationFrame(() => resolve("timeout")), timeout); id = w.requestIdleCallback(timeoutDelay, { timeout: Number.parseInt("7000") }) }); return { c: () => window.cancelIdleCallback(id), p: p } } const triggers = [idleListener(), eventListeners()]; const hydrationPromise = Promise.race(triggers.map(t => t.p)).finally(() => { triggers.forEach(t => t.c()) }); return hydrationPromise; })(); })(); </script>
+    <script> (function () { function initSliders() { var roots = document.querySelectorAll('.kmb-site-slider, .kmb-slider'); roots.forEach(function (root) { var track = root.querySelector('.kmb-slider-stage') || root.querySelector('.kmb-site-slider-stage'); if (!track) return; var clones = track.querySelectorAll('.kmb-slider-item.is-clone, .kmb-site-slider-item.is-clone'); for (var c = 0; c < clones.length; c++) clones[c].remove(); var slides = track.children; var count = slides.length; if (count <= 1) return; var itemsToShow = 1; var attr = root.getAttribute('data-slider-items-to-show'); if (attr) { var n = parseInt(attr, 10); if (n >= 1) itemsToShow = n; } if (itemsToShow === 1 && slides[0] && slides[0].style && slides[0].style.width) { var w = parseFloat(slides[0].style.width); if (w > 0 && w <= 100) itemsToShow = Math.round(100 / w); } itemsToShow = Math.max(1, Math.min(itemsToShow, count)); var maxStep = Math.max(0, count - itemsToShow); var prevBtn = root.querySelector('.kmb-slide-prev-btn'); var nextBtn = root.querySelector('.kmb-slide-next-btn'); var indicators = root.querySelectorAll('.slider-indicator, .kmb-site-slider-indicator'); var currentStep = 0; track.style.width = (count * (100 / itemsToShow)) + '%'; track.style.display = 'flex'; track.style.flexWrap = 'nowrap'; var slideWidthPct = 100 / count; for (var s = 0; s < slides.length; s++) { slides[s].style.flex = '0 0 ' + slideWidthPct + '%'; slides[s].style.width = slideWidthPct + '%'; slides[s].style.minWidth = '0'; slides[s].style.boxSizing = 'border-box'; } function goToStep(step) { currentStep = Math.max(0, Math.min(maxStep, step)); track.style.transition = 'transform 0.3s ease'; track.style.transform = 'translate3d(-' + (currentStep * slideWidthPct) + '%, 0, 0)'; for (var k = 0; k < indicators.length; k++) { indicators[k].classList.toggle('active', k === currentStep); indicators[k].setAttribute('aria-current', k === currentStep ? 'true' : 'false'); } if (prevBtn) prevBtn.disabled = currentStep === 0; if (nextBtn) nextBtn.disabled = currentStep === maxStep; } if (prevBtn) prevBtn.addEventListener('click', function () { goToStep(currentStep - 1); }); if (nextBtn) nextBtn.addEventListener('click', function () { goToStep(currentStep + 1); }); for (var j = 0; j < indicators.length; j++) { (function (idx) { indicators[idx].addEventListener('click', function () { goToStep(Math.min(idx, maxStep)); }); })(j); } goToStep(0); }); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initSliders); else initSliders(); })(); </script>
+</body>
+
+</html>
